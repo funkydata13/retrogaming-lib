@@ -1,4 +1,4 @@
-let J=[],M=[],I={machines:{},jeux:{}};
+let J=[],M=[],C=[],I={machines:{},jeux:{}};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const enc=encodeURIComponent;
@@ -19,7 +19,12 @@ function nav(m){
   $('nav select').onchange=e=>location.hash='/m/'+enc(e.target.value);
 }
 function accueil(){
-  nav();$('main').innerHTML=`<h1>Ma ludothèque rétro</h1><div class="grid">${M.map(m=>`<a class="card" href="#/m/${enc(m.machine)}">${img(I.machines[m.machine],m.machine)}<div>${esc(m.machine)}</div><span>${J.filter(j=>j.machine==m.machine).length} jeux</span></a>`).join('')}</div>`;
+  nav();
+  const carte=m=>`<a class="card" href="#/m/${enc(m.machine)}">${img(I.machines[m.machine],m.machine)}<div>${esc(m.machine)}</div><span>${J.filter(j=>j.machine==m.machine).length} jeux</span></a>`;
+  const id=x=>String(x||'').trim();
+  const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
+  G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
+  $('main').innerHTML='<h1>Ma ludothèque rétro</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
 function machine(nom){
   const m=M.find(x=>x.machine==nom);if(!m)return accueil();
@@ -60,5 +65,6 @@ const lire=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u);retur
     [J,M]=(await Promise.all([lire(SOURCES.jeux),lire(SOURCES.machines)])).map(csv);
   }catch(e){$('main').textContent='Impossible de lire les données : '+e.message;return}
   try{I=JSON.parse((await lire('images.json')).replace(/^\uFEFF/,''))}catch(e){}
+  try{C=csv(await lire(SOURCES.categories||'categories.csv'))}catch(e){}
   onhashchange=route;route();
 })();
