@@ -1,0 +1,2 @@
+// Remplacer par les adresses CSV publiees par Google Sheets
+const SOURCES = { jeux: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRDZdlte7B9wF1YSAfS5Y1p7yDXvlG4lIkQHOZqAJ7DK41wDwAEAncwQFpAv8sXtMa4HuzGQwslfMIH/pub?gid=0&single=true&output=csv", machines: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRDZdlte7B9wF1YSAfS5Y1p7yDXvlG4lIkQHOZqAJ7DK41wDwAEAncwQFpAv8sXtMa4HuzGQwslfMIH/pub?gid=42661701&single=true&output=csv" };

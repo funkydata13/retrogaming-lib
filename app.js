@@ -1,0 +1,64 @@
+let J=[],M=[],I={machines:{},jeux:{}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const enc=encodeURIComponent;
+function csv(t){
+  const R=[];let r=[],c='',q=false;t=t.replace(/^\uFEFF/,'');
+  for(let i=0;i<t.length;i++){const x=t[i];
+    if(q){if(x=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=x}
+    else if(x=='"')q=true;else if(x==','){r.push(c);c=''}
+    else if(x=='\n'){r.push(c);R.push(r);r=[];c=''}else if(x!='\r')c+=x}
+  if(c||r.length){r.push(c);R.push(r)}
+  const h=R.shift();return R.map(l=>Object.fromEntries(h.map((k,i)=>[k,l[i]||''])));
+}
+const img=(src,alt)=>src?`<img class="pic" loading="lazy" src="${esc(src)}" alt="${esc(alt)}">`:`<span class="pic">${esc(alt)}</span>`;
+const lien=(u,t)=>/^https?:\/\//.test(u)?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`:'';
+function nav(m){
+  $('nav').innerHTML=`<a href="#">Accueil</a>`+(m?`<a href="#/m/${enc(m)}">${esc(m)}</a>`:'')+
+  `<select aria-label="Changer de machine"><option value="">Changer de machine</option>${M.map(x=>`<option>${esc(x.machine)}</option>`).join('')}</select>`;
+  $('nav select').onchange=e=>location.hash='/m/'+enc(e.target.value);
+}
+function accueil(){
+  nav();$('main').innerHTML=`<h1>Ma ludothèque rétro</h1><div class="grid">${M.map(m=>`<a class="card" href="#/m/${enc(m.machine)}">${img(I.machines[m.machine],m.machine)}<div>${esc(m.machine)}</div><span>${J.filter(j=>j.machine==m.machine).length} jeux</span></a>`).join('')}</div>`;
+}
+function machine(nom){
+  const m=M.find(x=>x.machine==nom);if(!m)return accueil();
+  const L=J.filter(j=>j.machine==nom),G=[...new Set(L.flatMap(j=>j.genre.split(/ - |;/).map(s=>s.trim())).filter(Boolean))].sort();
+  nav(nom);
+  $('main').innerHTML=`<h1>${esc(nom)}</h1><p class="text">${esc(m.presentation)}</p><details><summary>Matériel</summary><p class="text">${esc(m.materiel)}</p></details>
+  <p><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select></p><div id="l"></div>`;
+  const draw=()=>{
+    const q=$('main input').value.toLowerCase(),g=$('#g').value;
+    const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g)));
+    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].map(r=>`<h2>${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
+  };
+  $('main input').oninput=$('#g').onchange=draw;draw();
+}
+function fiche(n){
+  const j=J[n];if(!j)return accueil();
+  const im=I.jeux[j.machine+'|'+j.titre]||{},s=[].concat(im.s||[]);
+  const bloc=(t,c)=>c?`<section><h2>${t}</h2>${c}</section>`:'';
+  const infos=[['Classement','rang'],['Année','annee'],['Région','region'],['Genre','genre'],['Joueurs','joueurs'],['Studio / éditeur','studio_editeur'],['Note','note']].filter(([,k])=>j[k]).map(([t,k])=>`<dt>${t}</dt><dd>${esc(j[k])}</dd>`).join('');
+  const liens=lien(j.doc_lien,j.doc_libelle||'Documentation')+lien(j.codes_lien,'Codes')+j.autres_liens.split(' | ').map(u=>lien(u,'Autre lien')).join('');
+  const id=(j.video.match(/(?:v=|youtu\.be\/)([\w-]{11})/)||[])[1];
+  const video=id?`<button id="v">Charger la vidéo</button>`:(j.video?`<ul>${lien(j.video,'Voir la vidéo')}</ul>`:'');
+  nav(j.machine);
+  $('main').innerHTML=`<h1>${esc(j.titre)}</h1>${im.v?`<img src="${esc(im.v)}" alt="Jaquette" style="max-width:260px">`:''}`+
+   bloc('Informations',`<dl>${infos}</dl>`)+
+   bloc('Avis',j.avis||j.autres_commentaires?`<p class="text">${esc([j.avis,j.autres_commentaires].filter(Boolean).join('\n\n'))}</p>`:'')+
+   bloc('Screenshots',s.length?`<div class="shots">${s.map((u,i)=>`<a href="${esc(u)}" target="_blank"><img loading="lazy" src="${esc(u)}" alt="Capture ${i+1}"></a>`).join('')}</div>`:'')+
+   bloc('Liens',liens?`<ul>${liens}</ul>`:'')+bloc('Vidéos',video);
+  if(id)$('#v').onclick=e=>e.target.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}" allowfullscreen title="Vidéo"></iframe><p><a href="${esc(j.video)}" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p>`;
+}
+function route(){
+  const [,t,v]=location.hash.split('/');
+  t=='m'?machine(decodeURIComponent(v)):t=='j'?fiche(+v):accueil();scrollTo(0,0);
+}
+const lire=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u);return r.text()});
+(async()=>{
+  try{
+    [J,M]=(await Promise.all([lire(SOURCES.jeux),lire(SOURCES.machines)])).map(csv);
+  }catch(e){$('main').textContent='Impossible de lire les données : '+e.message;return}
+  try{I=JSON.parse((await lire('images.json')).replace(/^\uFEFF/,''))}catch(e){}
+  onhashchange=route;route();
+})();
