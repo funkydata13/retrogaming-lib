@@ -1,18 +1,42 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LA LISTE RÉTROGAMING DE FUNKY</title>
+<title>La liste rétrogaming de funkydata</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#171a3a;--card:#232752;--ink:#f4f2ff;--soft:#b9b8df;--or:#ffc53d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-a{color:var(--or)}nav,main{max-width:1100px;margin:auto;padding:14px}
-nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-input,select,button{font:inherit;padding:8px;border-radius:6px;border:1px solid #4a4f8c;background:var(--card);color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
-.card{background:var(--card);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--ink);padding-bottom:8px}
-.card div,.card span{display:block;padding:4px 10px}
-.pic{height:210px;width:100%;object-fit:contain;background:#0e1029;display:flex!important;align-items:center;justify-content:center;text-align:center;color:var(--soft)}
-.badge{color:var(--or);font-weight:700}
+:root{--bg:#10122b;--card:#1c1f45;--line:#343873;--ink:#f3f2ff;--soft:#aeadd6;--or:#ffc53d;--cyan:#4fd8e8;--rose:#ff6b8b}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 90% 420px at 50% 0,#2b2a68,transparent),var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif}
+a{color:var(--cyan)}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:18px;flex-wrap:wrap;align-items:center;padding:10px max(20px,calc(50% - 570px));background:#0b0d21ee;border-bottom:2px solid var(--line)}
+nav a{font:600 1rem 'Chakra Petch',sans-serif;text-decoration:none;color:var(--ink)}nav a:hover{color:var(--or)}
+nav select{margin-left:auto}
+main{max-width:1180px;margin:auto;padding:20px 20px 70px}
+h1,h2{font-family:'Chakra Petch',sans-serif;line-height:1.2}
+h1{font-size:clamp(2rem,6vw,3.4rem);margin:24px 0}
+h1::after{content:"";display:block;width:90px;height:6px;margin-top:12px;background:linear-gradient(90deg,var(--or) 33%,var(--rose) 33% 66%,var(--cyan) 66%)}
+main h2{display:flex;align-items:center;gap:14px;font-size:1.35rem;margin:44px 0 18px;color:var(--c,var(--or))}
+main h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h2.exc{--c:var(--cyan)}h2.men{--c:var(--rose)}
+input,select,button{font:inherit;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{cursor:pointer;background:var(--or);color:#10122b;border:0;font-weight:600}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.intro,section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 22px 16px;margin-bottom:20px}
+summary{cursor:pointer;color:var(--or);font-weight:600}
+.filtres{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);padding-bottom:10px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.card:hover{transform:translateY(-5px);border-color:var(--or);box-shadow:0 14px 28px #0008}
+.card div{padding:10px 12px 2px;font:600 1rem/1.3 'Chakra Petch',sans-serif}
+.card>span:not(.pic){padding:0 12px;color:var(--soft);font-size:.9rem}
+.pic{width:100%;height:220px;object-fit:contain;padding:10px;background:#090a1b;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soft)}
+.badge{float:right;background:var(--or);color:#10122b;border-radius:20px;padding:0 9px;font-size:.75rem}
 .text{white-space:pre-line;max-width:75ch}
-section{background:var(--card);border-radius:8px;padding:4px 18px 14px;margin:14px 0}
-.shots img{width:100%;border-radius:6px}.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-iframe{width:100%;max-width:720px;aspect-ratio:16/9;border:0}dt{color:var(--soft)}dd{margin:0 0 6px}
+.fiche{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.fiche>div{min-width:0}
+.jaquette{display:block;width:100%;border-radius:12px;box-shadow:0 14px 34px #000a;margin-bottom:20px}
+section h2{margin:12px 0!important;font-size:1.1rem!important}
+dl{margin:0}dt{color:var(--soft);font-size:.8rem;text-transform:uppercase}dd{margin:0;padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.shots img{width:100%;border-radius:8px}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
+@media(max-width:700px){.fiche{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.pic{height:180px}.jaquette{max-width:260px;margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
 </style></head><body><nav></nav><main>Chargement…</main><script src="config.js"></script><script src="app.js"></script></body></html>
