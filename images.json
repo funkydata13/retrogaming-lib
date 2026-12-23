@@ -2,6 +2,7 @@
     "machines":  {
                      "AMSTRAD CPC":  "jeux/amstrad-cpc/image.jpg",
                      "SNK NEO-GEO":  "jeux/snk-neo-geo/image.jpg",
+                     "NEC PC-ENGINE":  "jeux/nec-pc-engine/image.jpg",
                      "SEGA DREAMCAST":  "jeux/sega-dreamcast/image.jpg",
                      "NINTENDO 64":  "jeux/nintendo-64/image.jpg",
                      "3DO":  "jeux/3do/image.jpg",
@@ -10,6 +11,7 @@
                      "SEGA SATURN":  "jeux/sega-saturn/image.jpg",
                      "SEGA MASTER SYSTEM":  "jeux/sega-master-system/image.jpg",
                      "SEGA 32X":  "jeux/sega-32x/image.jpg",
+                     "COMMODORE AMIGA":  "jeux/commodore-amiga/image.jpg",
                      "SEGA MEGADRIVE":  "jeux/sega-megadrive/image.jpg",
                      "COMMODORE C64":  "jeux/commodore-c64/image.jpg",
                      "NINTENDO SUPER NES":  "jeux/nintendo-super-nes/image.jpg"
