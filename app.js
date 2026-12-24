@@ -24,7 +24,7 @@ function accueil(){
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
-  $('main').innerHTML='<h1>La liste retrogaming de funkydata</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
+  $('main').innerHTML='<h1>Liste des machines</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
 // Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
 const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
@@ -37,7 +37,7 @@ function machine(nom){
   const draw=()=>{
     const q=$('main input').value.toLowerCase(),g=$('#g').value;
     const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g)));
-    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
+    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
   };
   $('main input').oninput=$('#g').onchange=draw;draw();
 }
@@ -48,13 +48,12 @@ function fiche(n){
   const infos=[['Classement','rang'],['Année','annee'],['Région','region'],['Genre','genre'],['Joueurs','joueurs'],['Studio / éditeur','studio_editeur'],['Note','note']].filter(([,k])=>j[k]).map(([t,k])=>`<dt>${t}</dt><dd>${esc(j[k])}</dd>`).join('');
   const liens=lien(j.doc_lien,j.doc_libelle||'Documentation')+lien(j.codes_lien,'Codes')+j.autres_liens.split(' | ').map(u=>lien(u,'Autre lien')).join('');
   const id=(j.video.match(/(?:v=|youtu\.be\/)([\w-]{11})/)||[])[1];
-  const video=id?`<button id="v">Charger la vidéo</button>`:(j.video?`<ul>${lien(j.video,'Voir la vidéo')}</ul>`:'');
+  const video=id?`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}" allowfullscreen title="Vidéo"></iframe><p><a href="${esc(j.video)}" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p>`:(j.video?`<ul>${lien(j.video,'Voir la vidéo')}</ul>`:'');
   nav(j.machine);
   $('main').innerHTML=`<h1>${esc(j.titre)}</h1><div class="fiche"><aside>${im.v?`<img class="jaquette" src="${esc(im.v)}" alt="Jaquette">`:''}${bloc('Informations',`<dl>${infos}</dl>`)}</aside><div>`+
    bloc('Avis',j.avis||j.autres_commentaires?`<p class="text">${esc([j.avis,j.autres_commentaires].filter(Boolean).join('\n\n'))}</p>`:'')+
    bloc('Screenshots',s.length?`<div class="shots">${s.map((u,i)=>`<a href="${esc(u)}" target="_blank"><img loading="lazy" src="${esc(u)}" alt="Capture ${i+1}"></a>`).join('')}</div>`:'')+
    bloc('Liens',liens?`<ul>${liens}</ul>`:'')+bloc('Vidéos',video)+'</div></div>';
-  if(id)$('#v').onclick=e=>e.target.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}" allowfullscreen title="Vidéo"></iframe><p><a href="${esc(j.video)}" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p>`;
 }
 function route(){
   const [,t,v]=location.hash.split('/');
