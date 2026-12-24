@@ -1,4 +1,4 @@
-let J=[],M=[],C=[],I={machines:{},jeux:{}};
+let N=[],J=[],M=[],C=[],I={machines:{},jeux:{}};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const enc=encodeURIComponent;
@@ -24,7 +24,7 @@ function accueil(){
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
-  $('main').innerHTML='<h1>Liste des machines</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
+  $('main').innerHTML='<h1>Liste des machines</h1>'+(N.length?`<details class="intro"><summary>Mises à jour</summary><ul>${N.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>`:'')+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
 // Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
 const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
@@ -66,5 +66,6 @@ const lire=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u);retur
   }catch(e){$('main').textContent='Impossible de lire les données : '+e.message;return}
   try{I=JSON.parse((await lire('images.json')).replace(/^\uFEFF/,''))}catch(e){}
   try{C=csv(await lire(SOURCES.categories||'categories.csv'))}catch(e){}
+  try{N=(await lire('maj.txt')).split('\n').map(l=>l.replace(/^\uFEFF/,'').trim().replace(/^[-*•]\s+/,'')).filter(Boolean)}catch(e){}
   onhashchange=route;route();
 })();
