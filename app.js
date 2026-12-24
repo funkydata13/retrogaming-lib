@@ -24,7 +24,7 @@ function accueil(){
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
-  $('main').innerHTML='<h1>Ma ludothèque rétro</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
+  $('main').innerHTML='<h1>La liste retrogaming de funkydata</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
 // Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
 const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
