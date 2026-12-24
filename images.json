@@ -488,6 +488,15 @@
                                                          ],
                                                    "v":  "jeux/amstrad-cpc/joe-blade-iii/vignette.jpg"
                                                },
+                 "SONY PLAYSTATION|MEGAMAN X4":  {
+                                                     "s":  [
+                                                               "jeux/sony-playstation/megaman-x4/screenshots/1.jpg",
+                                                               "jeux/sony-playstation/megaman-x4/screenshots/2.jpg",
+                                                               "jeux/sony-playstation/megaman-x4/screenshots/3.jpg",
+                                                               "jeux/sony-playstation/megaman-x4/screenshots/4.jpg"
+                                                           ],
+                                                     "v":  "jeux/sony-playstation/megaman-x4/vignette.jpg"
+                                                 },
                  "NINTENDO SUPER NES|WARIO\u0027S WOODS":  {
                                                                "s":  [
                                                                          "jeux/nintendo-super-nes/wario-s-woods/screenshots/1.jpg"
@@ -761,6 +770,16 @@
                                                 ],
                                           "v":  "jeux/amstrad-cpc/feud/vignette.jpg"
                                       },
+                 "SONY PLAYSTATION|RAYMAN":  {
+                                                 "s":  [
+                                                           "jeux/sony-playstation/rayman/screenshots/1.jpg",
+                                                           "jeux/sony-playstation/rayman/screenshots/2.jpg",
+                                                           "jeux/sony-playstation/rayman/screenshots/3.jpg",
+                                                           "jeux/sony-playstation/rayman/screenshots/4.jpg",
+                                                           "jeux/sony-playstation/rayman/screenshots/5.jpg"
+                                                       ],
+                                                 "v":  "jeux/sony-playstation/rayman/vignette.jpg"
+                                             },
                  "COMMODORE AMIGA|LOOM":  {
                                               "s":  [
                                                         "jeux/commodore-amiga/loom/screenshots/1.jpg"
@@ -2356,6 +2375,15 @@
                                                                                       ],
                                                                                 "v":  "jeux/nintendo-super-nes/super-star-wars-return-of-the-jedi/vignette.jpg"
                                                                             },
+                 "SONY PLAYSTATION|EINHAENDER":  {
+                                                     "s":  [
+                                                               "jeux/sony-playstation/einhaender/screenshots/1.jpg",
+                                                               "jeux/sony-playstation/einhaender/screenshots/2.jpg",
+                                                               "jeux/sony-playstation/einhaender/screenshots/3.jpg",
+                                                               "jeux/sony-playstation/einhaender/screenshots/4.jpg"
+                                                           ],
+                                                     "v":  "jeux/sony-playstation/einhaender/vignette.jpg"
+                                                 },
                  "SONY PLAYSTATION|SPYRO THE DRAGON":  {
                                                            "s":  [
                                                                      "jeux/sony-playstation/spyro-the-dragon/screenshots/1.jpg"
@@ -3310,6 +3338,13 @@
                                                             ],
                                                       "v":  "jeux/sega-megadrive/altered-beast/vignette.jpg"
                                                   },
+                 "SONY PLAYSTATION|NBA HANGTIME":  {
+                                                       "s":  [
+                                                                 "jeux/sony-playstation/nba-hangtime/screenshots/1.jpg",
+                                                                 "jeux/sony-playstation/nba-hangtime/screenshots/2.jpg"
+                                                             ],
+                                                       "v":  "jeux/sony-playstation/nba-hangtime/vignette.jpg"
+                                                   },
                  "SEGA SATURN|GOLDEN AXE: THE DUEL":  {
                                                           "s":  [
                                                                     "jeux/sega-saturn/golden-axe-the-duel/screenshots/1.jpg"
@@ -3340,6 +3375,16 @@
                                                                                      ],
                                                                                "v":  "jeux/sega-dreamcast/marvel-vs-capcom-2-new-age-of-heroes/vignette.jpg"
                                                                            },
+                 "SONY PLAYSTATION|RAPID RELOAD":  {
+                                                       "s":  [
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/1.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/2.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/3.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/4.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/5.jpg"
+                                                             ],
+                                                       "v":  "jeux/sony-playstation/rapid-reload/vignette.jpg"
+                                                   },
                  "SEGA MEGADRIVE|MEGA MAN: THE WILY WARS":  {
                                                                 "s":  [
                                                                           "jeux/sega-megadrive/mega-man-the-wily-wars/screenshots/1.jpg"
