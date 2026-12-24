@@ -24,8 +24,10 @@ function accueil(){
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
-  $('main').innerHTML='<h1>Les machines</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
+  $('main').innerHTML='<h1>Ma ludothèque rétro</h1>'+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
+// Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
+const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
 function machine(nom){
   const m=M.find(x=>x.machine==nom);if(!m)return accueil();
   const L=J.filter(j=>j.machine==nom),G=[...new Set(L.flatMap(j=>j.genre.split(/ - |;/).map(s=>s.trim())).filter(Boolean))].sort();
@@ -35,7 +37,7 @@ function machine(nom){
   const draw=()=>{
     const q=$('main input').value.toLowerCase(),g=$('#g').value;
     const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g)));
-    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
+    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
   };
   $('main input').oninput=$('#g').onchange=draw;draw();
 }
