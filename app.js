@@ -51,6 +51,7 @@ function fiche(n){
   const video=id?`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}" allowfullscreen title="Vidéo"></iframe><p><a href="${esc(j.video)}" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p>`:(j.video?`<ul>${lien(j.video,'Voir la vidéo')}</ul>`:'');
   nav(j.machine);
   $('main').innerHTML=`<h1>${esc(j.titre)}</h1><div class="fiche"><aside>${im.v?`<img class="jaquette" src="${esc(im.v)}" alt="Jaquette">`:''}${bloc('Informations',`<dl>${infos}</dl>`)}</aside><div>`+
+   bloc('Description',j.description?`<p class="text">${esc(j.description)}</p>`:'')+
    bloc('Avis',j.avis||j.autres_commentaires?`<p class="text">${esc([j.avis,j.autres_commentaires].filter(Boolean).join('\n\n'))}</p>`:'')+
    bloc('Screenshots',s.length?`<div class="shots">${s.map((u,i)=>`<a href="${esc(u)}" target="_blank"><img loading="lazy" src="${esc(u)}" alt="Capture ${i+1}"></a>`).join('')}</div>`:'')+
    bloc('Liens',liens?`<ul>${liens}</ul>`:'')+bloc('Vidéos',video)+'</div></div>';
