@@ -2280,12 +2280,6 @@
                                                                              ],
                                                                        "v":  "jeux/sony-playstation/oddworld-abe-s-oddysee/vignette.jpg"
                                                                    },
-                 "SEGA SATURN|DIE HARD ARCADE":  {
-                                                     "s":  [
-                                                               "jeux/sega-saturn/die-hard-arcade/screenshots/1.jpg"
-                                                           ],
-                                                     "v":  "jeux/sega-saturn/die-hard-arcade/vignette.jpg"
-                                                 },
                  "NINTENDO SUPER NES|PILOTWINGS":  {
                                                        "s":  [
                                                                  "jeux/nintendo-super-nes/pilotwings/screenshots/1.jpg"
@@ -2354,12 +2348,12 @@
                                                                                       ],
                                                                                 "v":  "jeux/nintendo-super-nes/super-star-wars-return-of-the-jedi/vignette.jpg"
                                                                             },
-                 "SONY PLAYSTATION|SPYRO THE DRAGON":  {
-                                                           "s":  [
-                                                                     "jeux/sony-playstation/spyro-the-dragon/screenshots/1.jpg"
-                                                                 ],
-                                                           "v":  "jeux/sony-playstation/spyro-the-dragon/vignette.jpg"
-                                                       },
+                 "SEGA SATURN|DIE HARD ARCADE":  {
+                                                     "s":  [
+                                                               "jeux/sega-saturn/die-hard-arcade/screenshots/1.jpg"
+                                                           ],
+                                                     "v":  "jeux/sega-saturn/die-hard-arcade/vignette.jpg"
+                                                 },
                  "SEGA DREAMCAST|STREET FIGHTER III: 3RD STRIKE":  {
                                                                        "s":  [
                                                                                  "jeux/sega-dreamcast/street-fighter-iii-3rd-strike/screenshots/1.jpg"
@@ -3250,6 +3244,12 @@
                                                           ],
                                                     "v":  "jeux/sega-megadrive/road-rash-2/vignette.jpg"
                                                 },
+                 "SONY PLAYSTATION|SPYRO THE DRAGON":  {
+                                                           "s":  [
+                                                                     "jeux/sony-playstation/spyro-the-dragon/screenshots/1.jpg"
+                                                                 ],
+                                                           "v":  "jeux/sony-playstation/spyro-the-dragon/vignette.jpg"
+                                                       },
                  "SEGA MEGADRIVE|GYNOUG":  {
                                                "s":  [
                                                          "jeux/sega-megadrive/gynoug/screenshots/1.jpg"
@@ -4171,6 +4171,12 @@
                                                                                          ],
                                                                                    "v":  "jeux/sega-master-system/wonder-boy-iii-the-dragon-s-trap/vignette.jpg"
                                                                                },
+                 "NINTENDO 64|BANJO-TOOIE":  {
+                                                 "s":  [
+                                                           "jeux/nintendo-64/banjo-tooie/screenshots/1.jpg"
+                                                       ],
+                                                 "v":  "jeux/nintendo-64/banjo-tooie/vignette.jpg"
+                                             },
                  "SEGA DREAMCAST|GRANDIA II":  {
                                                    "s":  [
                                                              "jeux/sega-dreamcast/grandia-ii/screenshots/1.jpg"
