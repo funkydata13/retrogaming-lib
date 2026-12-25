@@ -1,3 +1,5 @@
+25/12/2026 - Séparation de l'Amiga en deux machines ECS (pré 1200) puis AGA (post 1200).
+25/12/2026 - Ajout PC-Engine CD et Atari Jaguar.
 25/12/2026 - Rédaction des descriptions terminés et corrections.
 25/12/2026 - Ajout d'une description aux jeux.
 24/12/2026 - Ajout et mise à jour de la PlayStation.
