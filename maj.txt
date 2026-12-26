@@ -1,3 +1,4 @@
+26/12/2026 - Vidéos et corrections PC-Engine CD et Atari Jaguar. Ajout Mega CD.
 25/12/2026 - Séparation de l'Amiga en deux machines ECS (pré 1200) puis AGA (post 1200).
 25/12/2026 - Ajout PC-Engine CD et Atari Jaguar.
 25/12/2026 - Rédaction des descriptions terminés et corrections.

@@ -9,6 +9,7 @@
                      "NINTENDO GAMECUBE":  "jeux/nintendo-gamecube/image.jpg",
                      "COMMODORE AMIGA (AGA)":  "jeux/commodore-amiga-aga/image.jpg",
                      "SEGA 32X":  "jeux/sega-32x/image.jpg",
+                     "SEGA CD":  "jeux/sega-cd/image.jpg",
                      "NINTENDO NES":  "jeux/nintendo-nes/image.jpg",
                      "SEGA SATURN":  "jeux/sega-saturn/image.jpg",
                      "SONY PLAYSTATION":  "jeux/sony-playstation/image.jpg",
@@ -286,6 +287,12 @@
                                                                                  ],
                                                                            "v":  "jeux/sega-megadrive/micro-machines-2-turbo-tournament/vignette.jpg"
                                                                        },
+                 "SEGA MASTER SYSTEM|POWER STRIKE":  {
+                                                         "s":  [
+                                                                   "jeux/sega-master-system/power-strike/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-master-system/power-strike/vignette.jpg"
+                                                     },
                  "COMMODORE C64|BANK PANIC":  {
                                                   "v":  "",
                                                   "s":  [
@@ -719,12 +726,16 @@
                                                              ],
                                                        "v":  "jeux/commodore-amiga/cannon-fodder/vignette.jpg"
                                                    },
-                 "NINTENDO 64|WAVE RACE 64":  {
-                                                  "s":  [
-                                                            "jeux/nintendo-64/wave-race-64/screenshots/1.jpg"
-                                                        ],
-                                                  "v":  "jeux/nintendo-64/wave-race-64/vignette.jpg"
-                                              },
+                 "SEGA CD|ROBO ALESTE":  {
+                                             "s":  [
+                                                       "jeux/sega-cd/robo-aleste/screenshots/1.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/2.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/3.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/4.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/5.jpg"
+                                                   ],
+                                             "v":  "jeux/sega-cd/robo-aleste/vignette.jpg"
+                                         },
                  "NINTENDO SUPER NES|SUPER PUNCH-OUT!!":  {
                                                               "s":  [
                                                                         "jeux/nintendo-super-nes/super-punch-out/screenshots/1.jpg"
@@ -789,6 +800,12 @@
                                                        ],
                                                  "v":  "jeux/sony-playstation/rayman/vignette.jpg"
                                              },
+                 "SEGA DREAMCAST|RAYMAN 2: THE GREAT ESCAPE":  {
+                                                                   "s":  [
+                                                                             "jeux/sega-dreamcast/rayman-2-the-great-escape/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/sega-dreamcast/rayman-2-the-great-escape/vignette.jpg"
+                                                               },
                  "COMMODORE AMIGA|LOOM":  {
                                               "s":  [
                                                         "jeux/commodore-amiga/loom/screenshots/1.jpg"
@@ -925,12 +942,6 @@
                                                                                           ],
                                                                                     "v":  "jeux/nintendo-super-nes/street-fighter-ii-turbo-hyper-fighting/vignette.jpg"
                                                                                 },
-                 "SEGA MEGADRIVE|FORGOTTEN WORLDS":  {
-                                                         "s":  [
-                                                                   "jeux/sega-megadrive/forgotten-worlds/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-megadrive/forgotten-worlds/vignette.jpg"
-                                                     },
                  "SEGA DREAMCAST|SEGA RALLY 2":  {
                                                      "s":  [
                                                                "jeux/sega-dreamcast/sega-rally-2/screenshots/1.jpg"
@@ -956,6 +967,12 @@
                                                              ],
                                                        "v":  "jeux/nintendo-super-nes/mega-man-x/vignette.jpg"
                                                    },
+                 "SEGA CD|POPFUL MAIL":  {
+                                             "s":  [
+                                                       "jeux/sega-cd/popful-mail/screenshots/1.jpg"
+                                                   ],
+                                             "v":  "jeux/sega-cd/popful-mail/vignette.jpg"
+                                         },
                  "COMMODORE AMIGA|DUNE II: BATTLE FOR ARRAKIS":  {
                                                                      "s":  [
                                                                                "jeux/commodore-amiga/dune-ii-battle-for-arrakis/screenshots/1.jpg"
@@ -968,12 +985,6 @@
                                                         ],
                                                   "v":  "jeux/sega-megadrive/sparkster/vignette.jpg"
                                               },
-                 "3DO|RETURN FIRE":  {
-                                         "s":  [
-
-                                               ],
-                                         "v":  "jeux/3do/return-fire/vignette.jpg"
-                                     },
                  "NINTENDO SUPER NES|RUN SABER":  {
                                                       "s":  [
                                                                 "jeux/nintendo-super-nes/run-saber/screenshots/1.jpg"
@@ -1010,6 +1021,12 @@
                                                     ],
                                               "v":  "jeux/sega-32x/blackthorne/vignette.jpg"
                                           },
+                 "SEGA CD|EARTHWORM JIM: SPECIAL EDITION":  {
+                                                                "s":  [
+                                                                          "jeux/sega-cd/earthworm-jim-special-edition/screenshots/1.jpg"
+                                                                      ],
+                                                                "v":  "jeux/sega-cd/earthworm-jim-special-edition/vignette.jpg"
+                                                            },
                  "COMMODORE AMIGA|PINBALL DREAMS":  {
                                                         "s":  [
                                                                   "jeux/commodore-amiga/pinball-dreams/screenshots/1.jpg"
@@ -1107,6 +1124,13 @@
                                                                ],
                                                          "v":  "jeux/sega-saturn/the-legend-of-oasis/vignette.jpg"
                                                      },
+                 "NEC PC-ENGINE CD|STAR PARODIA":  {
+                                                       "s":  [
+                                                                 "jeux/nec-pc-engine-cd/star-parodia/screenshots/1.jpg",
+                                                                 "jeux/nec-pc-engine-cd/star-parodia/screenshots/2.jpg"
+                                                             ],
+                                                       "v":  "jeux/nec-pc-engine-cd/star-parodia/vignette.jpg"
+                                                   },
                  "NINTENDO SUPER NES|SUNSET RIDERS":  {
                                                           "s":  [
                                                                     "jeux/nintendo-super-nes/sunset-riders/screenshots/1.jpg"
@@ -1232,6 +1256,12 @@
                                                         ],
                                                   "v":  "jeux/snk-neo-geo/metal-slug-5/vignette.jpg"
                                               },
+                 "SEGA DREAMCAST|SKIES OF ARCADIA":  {
+                                                         "s":  [
+                                                                   "jeux/sega-dreamcast/skies-of-arcadia/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-dreamcast/skies-of-arcadia/vignette.jpg"
+                                                     },
                  "COMMODORE C64|GHOSTBUSTERS":  {
                                                     "s":  [
                                                               "jeux/commodore-c64/ghostbusters/screenshots/1.jpg"
@@ -1347,15 +1377,12 @@
                                                    ],
                                              "v":  "jeux/commodore-c64/delta/vignette.jpg"
                                          },
-                 "COMMODORE AMIGA|MONKEY ISLAND 2: LECHUCK\u0027S REVENGE":  {
-                                                                                 "s":  [
-                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/1.jpg",
-                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/2.jpg",
-                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/3.jpg",
-                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/4.jpg"
-                                                                                       ],
-                                                                                 "v":  "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/vignette.jpg"
-                                                                             },
+                 "COMMODORE AMIGA|TOKI":  {
+                                              "s":  [
+                                                        "jeux/commodore-amiga/toki/screenshots/1.jpg"
+                                                    ],
+                                              "v":  "jeux/commodore-amiga/toki/vignette.jpg"
+                                          },
                  "COMMODORE AMIGA (AGA)|SLAM TILT: THE PINBALL GAME":  {
                                                                            "s":  [
                                                                                      "jeux/commodore-amiga-aga/slam-tilt-the-pinball-game/screenshots/1.jpg",
@@ -1383,6 +1410,12 @@
                                                                 ],
                                                           "v":  "jeux/sega-master-system/double-dragon/vignette.jpg"
                                                       },
+                 "COMMODORE AMIGA|SWIV":  {
+                                              "s":  [
+                                                        "jeux/commodore-amiga/swiv/screenshots/1.jpg"
+                                                    ],
+                                              "v":  "jeux/commodore-amiga/swiv/vignette.jpg"
+                                          },
                  "NINTENDO NES|TEENAGE MUTANT HERO TURTLES":  {
                                                                   "s":  [
                                                                             "jeux/nintendo-nes/teenage-mutant-hero-turtles/screenshots/1.jpg"
@@ -1490,6 +1523,13 @@
                                                                "jeux/atari-jaguar/iron-soldier-2/screenshots/1.jpg"
                                                            ],
                                                      "v":  "jeux/atari-jaguar/iron-soldier-2/vignette.jpg"
+                                                 },
+                 "SEGA CD|LUNAR: ETERNAL BLUE":  {
+                                                     "s":  [
+                                                               "jeux/sega-cd/lunar-eternal-blue/screenshots/1.jpg",
+                                                               "jeux/sega-cd/lunar-eternal-blue/screenshots/2.jpg"
+                                                           ],
+                                                     "v":  "jeux/sega-cd/lunar-eternal-blue/vignette.jpg"
                                                  },
                  "NINTENDO 64|SUPER MARIO 64":  {
                                                     "s":  [
@@ -1728,6 +1768,12 @@
                                                     ],
                                               "v":  "jeux/nintendo-64/f-zero-x/vignette.jpg"
                                           },
+                 "SEGA CD|DARK WIZARD":  {
+                                             "s":  [
+                                                       "jeux/sega-cd/dark-wizard/screenshots/1.jpg"
+                                                   ],
+                                             "v":  "jeux/sega-cd/dark-wizard/vignette.jpg"
+                                         },
                  "NINTENDO SUPER NES|DRAGON BALL Z: SUPER BUTOUDEN":  {
                                                                           "s":  [
                                                                                     "jeux/nintendo-super-nes/dragon-ball-z-super-butouden/screenshots/1.jpg"
@@ -1787,12 +1833,13 @@
                                                                  ],
                                                            "v":  "jeux/sega-megadrive/dragon-s-fury/vignette.jpg"
                                                        },
-                 "COMMODORE AMIGA|SWIV":  {
-                                              "s":  [
-                                                        "jeux/commodore-amiga/swiv/screenshots/1.jpg"
-                                                    ],
-                                              "v":  "jeux/commodore-amiga/swiv/vignette.jpg"
-                                          },
+                 "NEC PC-ENGINE CD|SPRIGGAN MARK 2: RE-TERRAFORM PROJECT":  {
+                                                                                "s":  [
+                                                                                          "jeux/nec-pc-engine-cd/spriggan-mark-2-re-terraform-project/screenshots/1.jpg",
+                                                                                          "jeux/nec-pc-engine-cd/spriggan-mark-2-re-terraform-project/screenshots/2.jpg"
+                                                                                      ],
+                                                                                "v":  "jeux/nec-pc-engine-cd/spriggan-mark-2-re-terraform-project/vignette.jpg"
+                                                                            },
                  "NINTENDO NES|KABUKI QUANTUM FIGHTER":  {
                                                              "s":  [
                                                                        "jeux/nintendo-nes/kabuki-quantum-fighter/screenshots/1.jpg"
@@ -1824,12 +1871,18 @@
                                                                                      ],
                                                                                "v":  "jeux/nintendo-gamecube/paper-mario-the-thousand-year-door/vignette.jpg"
                                                                            },
-                 "NINTENDO SUPER NES|FINAL FANTASY VI (III)":  {
-                                                                   "s":  [
-                                                                             "jeux/nintendo-super-nes/final-fantasy-vi-iii/screenshots/1.jpg"
-                                                                         ],
-                                                                   "v":  "jeux/nintendo-super-nes/final-fantasy-vi-iii/vignette.jpg"
-                                                               },
+                 "SEGA MEGADRIVE|FORGOTTEN WORLDS":  {
+                                                         "s":  [
+                                                                   "jeux/sega-megadrive/forgotten-worlds/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-megadrive/forgotten-worlds/vignette.jpg"
+                                                     },
+                 "SONY PLAYSTATION|GRAN TURISMO 2":  {
+                                                         "s":  [
+                                                                   "jeux/sony-playstation/gran-turismo-2/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sony-playstation/gran-turismo-2/vignette.jpg"
+                                                     },
                  "COMMODORE C64|ZAXXON":  {
                                               "s":  [
                                                         "jeux/commodore-c64/zaxxon/screenshots/1.png"
@@ -1842,12 +1895,12 @@
                                                                    ],
                                                              "v":  "jeux/nintendo-super-nes/the-lost-vikings/vignette.jpg"
                                                          },
-                 "SEGA DREAMCAST|STAR WARS: EPISODE I: RACER":  {
-                                                                    "s":  [
-                                                                              "jeux/sega-dreamcast/star-wars-episode-i-racer/screenshots/1.jpg"
-                                                                          ],
-                                                                    "v":  "jeux/sega-dreamcast/star-wars-episode-i-racer/vignette.jpg"
-                                                                },
+                 "AMSTRAD CPC|GAUNTLET":  {
+                                              "s":  [
+                                                        "jeux/amstrad-cpc/gauntlet/screenshots/1.png"
+                                                    ],
+                                              "v":  "jeux/amstrad-cpc/gauntlet/vignette.jpg"
+                                          },
                  "NINTENDO SUPER NES|KIRBY\u0027S DREAM LAND 3":  {
                                                                       "s":  [
                                                                                 "jeux/nintendo-super-nes/kirby-s-dream-land-3/screenshots/1.jpg"
@@ -2002,6 +2055,13 @@
                                                  ],
                                            "v":  "jeux/amstrad-cpc/elite/vignette.jpg"
                                        },
+                 "NEC PC-ENGINE CD|GINGA FUKEI DENSETSU: SAPPHIRE":  {
+                                                                         "s":  [
+                                                                                   "jeux/nec-pc-engine-cd/ginga-fukei-densetsu-sapphire/screenshots/1.jpg",
+                                                                                   "jeux/nec-pc-engine-cd/ginga-fukei-densetsu-sapphire/screenshots/2.jpg"
+                                                                               ],
+                                                                         "v":  "jeux/nec-pc-engine-cd/ginga-fukei-densetsu-sapphire/vignette.jpg"
+                                                                     },
                  "NINTENDO 64|MARIO TENNIS":  {
                                                   "s":  [
                                                             "jeux/nintendo-64/mario-tennis/screenshots/1.jpg"
@@ -2198,12 +2258,12 @@
                                                            ],
                                                      "v":  "jeux/snk-neo-geo/puzzle-bobble-3/vignette.jpg"
                                                  },
-                 "COMMODORE C64|GAUNTLET":  {
-                                                "s":  [
-                                                          "jeux/commodore-c64/gauntlet/screenshots/1.jpg"
-                                                      ],
-                                                "v":  "jeux/commodore-c64/gauntlet/vignette.jpg"
-                                            },
+                 "SEGA CD|LUNAR: THE SILVER STAR":  {
+                                                        "s":  [
+                                                                  "jeux/sega-cd/lunar-the-silver-star/screenshots/1.jpg"
+                                                              ],
+                                                        "v":  "jeux/sega-cd/lunar-the-silver-star/vignette.jpg"
+                                                    },
                  "NINTENDO SUPER NES|DRAGON BALL Z: SUPER BUTOUDEN 2":  {
                                                                             "s":  [
                                                                                       "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-2/screenshots/1.jpg"
@@ -2301,6 +2361,12 @@
                                                             ],
                                                       "v":  "jeux/commodore-c64/operation-wolf/vignette.jpg"
                                                   },
+                 "SEGA CD|FINAL FIGHT CD":  {
+                                                "s":  [
+                                                          "jeux/sega-cd/final-fight-cd/screenshots/1.jpg"
+                                                      ],
+                                                "v":  "jeux/sega-cd/final-fight-cd/vignette.jpg"
+                                            },
                  "SNK NEO-GEO|THE KING OF FIGHTERS \u002798: ULTIMATE MATCH HERO":  {
                                                                                         "s":  [
                                                                                                   "jeux/snk-neo-geo/the-king-of-fighters-98-ultimate-match-hero/screenshots/1.jpg",
@@ -2388,18 +2454,33 @@
                                                              ],
                                                        "v":  "jeux/nintendo-super-nes/pilotwings/vignette.jpg"
                                                    },
-                 "SEGA DREAMCAST|RAYMAN 2: THE GREAT ESCAPE":  {
-                                                                   "s":  [
-                                                                             "jeux/sega-dreamcast/rayman-2-the-great-escape/screenshots/1.jpg"
-                                                                         ],
-                                                                   "v":  "jeux/sega-dreamcast/rayman-2-the-great-escape/vignette.jpg"
-                                                               },
+                 "SEGA CD|ETERNAL CHAMPIONS: CHALLENGE FROM THE DARK SIDE":  {
+                                                                                 "s":  [
+                                                                                           "jeux/sega-cd/eternal-champions-challenge-from-the-dark-side/screenshots/1.jpg"
+                                                                                       ],
+                                                                                 "v":  "jeux/sega-cd/eternal-champions-challenge-from-the-dark-side/vignette.jpg"
+                                                                             },
+                 "NINTENDO 64|WAVE RACE 64":  {
+                                                  "s":  [
+                                                            "jeux/nintendo-64/wave-race-64/screenshots/1.jpg"
+                                                        ],
+                                                  "v":  "jeux/nintendo-64/wave-race-64/vignette.jpg"
+                                              },
                  "COMMODORE AMIGA|DYNA BLASTER":  {
                                                       "s":  [
                                                                 "jeux/commodore-amiga/dyna-blaster/screenshots/1.jpg"
                                                             ],
                                                       "v":  "jeux/commodore-amiga/dyna-blaster/vignette.jpg"
                                                   },
+                 "NEC PC-ENGINE CD|SYLPHIA":  {
+                                                  "s":  [
+                                                            "jeux/nec-pc-engine-cd/sylphia/screenshots/1.jpg",
+                                                            "jeux/nec-pc-engine-cd/sylphia/screenshots/2.jpg",
+                                                            "jeux/nec-pc-engine-cd/sylphia/screenshots/3.jpg",
+                                                            "jeux/nec-pc-engine-cd/sylphia/screenshots/4.jpg"
+                                                        ],
+                                                  "v":  "jeux/nec-pc-engine-cd/sylphia/vignette.jpg"
+                                              },
                  "NINTENDO SUPER NES|SUPER TENNIS":  {
                                                          "s":  [
                                                                    "jeux/nintendo-super-nes/super-tennis/screenshots/1.jpg"
@@ -2502,12 +2583,21 @@
                                                                  ],
                                                            "v":  "jeux/nintendo-super-nes/metal-warriors/vignette.jpg"
                                                        },
-                 "SEGA SATURN|ASTAL":  {
-                                           "s":  [
-                                                     "jeux/sega-saturn/astal/screenshots/1.jpg"
-                                                 ],
-                                           "v":  "jeux/sega-saturn/astal/vignette.jpg"
-                                       },
+                 "COMMODORE C64|GAUNTLET":  {
+                                                "s":  [
+                                                          "jeux/commodore-c64/gauntlet/screenshots/1.jpg"
+                                                      ],
+                                                "v":  "jeux/commodore-c64/gauntlet/vignette.jpg"
+                                            },
+                 "COMMODORE AMIGA|MONKEY ISLAND 2: LECHUCK\u0027S REVENGE":  {
+                                                                                 "s":  [
+                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/1.jpg",
+                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/2.jpg",
+                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/3.jpg",
+                                                                                           "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/screenshots/4.jpg"
+                                                                                       ],
+                                                                                 "v":  "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/vignette.jpg"
+                                                                             },
                  "NINTENDO SUPER NES|STAR FOX":  {
                                                      "s":  [
                                                                "jeux/nintendo-super-nes/star-fox/screenshots/1.jpg"
@@ -2896,6 +2986,15 @@
                                                                          ],
                                                                    "v":  "jeux/snk-neo-geo/neo-drift-out-new-technology/vignette.jpg"
                                                                },
+                 "SEGA CD|KEIO FLYING SQUADRON":  {
+                                                      "s":  [
+                                                                "jeux/sega-cd/keio-flying-squadron/screenshots/1.jpg",
+                                                                "jeux/sega-cd/keio-flying-squadron/screenshots/2.jpg",
+                                                                "jeux/sega-cd/keio-flying-squadron/screenshots/3.jpg",
+                                                                "jeux/sega-cd/keio-flying-squadron/screenshots/4.jpg"
+                                                            ],
+                                                      "v":  "jeux/sega-cd/keio-flying-squadron/vignette.jpg"
+                                                  },
                  "SEGA MEGADRIVE|GOLDEN AXE II":  {
                                                       "s":  [
                                                                 "jeux/sega-megadrive/golden-axe-ii/screenshots/1.jpg"
@@ -3055,12 +3154,12 @@
                                                     ],
                                               "v":  "jeux/sega-megadrive/flink/vignette.jpg"
                                           },
-                 "SEGA DREAMCAST|SKIES OF ARCADIA":  {
-                                                         "s":  [
-                                                                   "jeux/sega-dreamcast/skies-of-arcadia/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-dreamcast/skies-of-arcadia/vignette.jpg"
-                                                     },
+                 "AMSTRAD CPC|RICK DANGEROUS II":  {
+                                                       "s":  [
+                                                                 "jeux/amstrad-cpc/rick-dangerous-ii/screenshots/1.jpg"
+                                                             ],
+                                                       "v":  "jeux/amstrad-cpc/rick-dangerous-ii/vignette.jpg"
+                                                   },
                  "SNK NEO-GEO|THE KING OF FIGHTERS \u002797":  {
                                                                    "s":  [
                                                                              "jeux/snk-neo-geo/the-king-of-fighters-97/screenshots/1.jpg"
@@ -3152,12 +3251,6 @@
                                                                    ],
                                                              "v":  "jeux/commodore-amiga-aga/deluxe-galaga/vignette.jpg"
                                                          },
-                 "AMSTRAD CPC|RICK DANGEROUS II":  {
-                                                       "s":  [
-                                                                 "jeux/amstrad-cpc/rick-dangerous-ii/screenshots/1.jpg"
-                                                             ],
-                                                       "v":  "jeux/amstrad-cpc/rick-dangerous-ii/vignette.jpg"
-                                                   },
                  "SNK NEO-GEO|SHOCK TROOPERS":  {
                                                     "s":  [
                                                               "jeux/snk-neo-geo/shock-troopers/screenshots/1.jpg",
@@ -3183,12 +3276,12 @@
                                                                   ],
                                                             "v":  "jeux/sony-playstation/final-fantasy-vii/vignette.jpg"
                                                         },
-                 "SEGA MASTER SYSTEM|POWER STRIKE":  {
-                                                         "s":  [
-                                                                   "jeux/sega-master-system/power-strike/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-master-system/power-strike/vignette.jpg"
-                                                     },
+                 "SEGA CD|SONIC CD++":  {
+                                            "s":  [
+                                                      "jeux/sega-cd/sonic-cd/screenshots/1.jpg"
+                                                  ],
+                                            "v":  "jeux/sega-cd/sonic-cd/vignette.jpg"
+                                        },
                  "SEGA MEGADRIVE|PHANTASY STAR IV":  {
                                                          "s":  [
                                                                    "jeux/sega-megadrive/phantasy-star-iv/screenshots/1.jpg"
@@ -3201,12 +3294,12 @@
                                                        ],
                                                  "v":  "jeux/amstrad-cpc/wec-le-mans/vignette.jpg"
                                              },
-                 "COMMODORE AMIGA|TOKI":  {
-                                              "s":  [
-                                                        "jeux/commodore-amiga/toki/screenshots/1.jpg"
-                                                    ],
-                                              "v":  "jeux/commodore-amiga/toki/vignette.jpg"
-                                          },
+                 "SEGA CD|SHINING FORCE CD":  {
+                                                  "s":  [
+                                                            "jeux/sega-cd/shining-force-cd/screenshots/1.jpg"
+                                                        ],
+                                                  "v":  "jeux/sega-cd/shining-force-cd/vignette.jpg"
+                                              },
                  "AMSTRAD CPC|YIE AR KUNG-FU":  {
                                                     "s":  [
                                                               "jeux/amstrad-cpc/yie-ar-kung-fu/screenshots/1.jpg"
@@ -3726,12 +3819,12 @@
                                                                   ],
                                                             "v":  "jeux/nintendo-gamecube/star-fox-assault/vignette.jpg"
                                                         },
-                 "SEGA DREAMCAST|OUTTRIGGER":  {
-                                                   "s":  [
-                                                             "jeux/sega-dreamcast/outtrigger/screenshots/1.jpg"
-                                                         ],
-                                                   "v":  "jeux/sega-dreamcast/outtrigger/vignette.jpg"
-                                               },
+                 "NINTENDO SUPER NES|FINAL FANTASY VI (III)":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-super-nes/final-fantasy-vi-iii/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-super-nes/final-fantasy-vi-iii/vignette.jpg"
+                                                               },
                  "NEC PC-ENGINE CD|LORDS OF THUNDER":  {
                                                            "s":  [
                                                                      "jeux/nec-pc-engine-cd/lords-of-thunder/screenshots/1.jpg"
@@ -3795,6 +3888,12 @@
                                                                       ],
                                                                 "v":  "jeux/nec-pc-engine-cd/ys-iv-the-dawn-of-ys/vignette.jpg"
                                                             },
+                 "SEGA DREAMCAST|OUTTRIGGER":  {
+                                                   "s":  [
+                                                             "jeux/sega-dreamcast/outtrigger/screenshots/1.jpg"
+                                                         ],
+                                                   "v":  "jeux/sega-dreamcast/outtrigger/vignette.jpg"
+                                               },
                  "SEGA DREAMCAST|CRAZY TAXI":  {
                                                    "s":  [
                                                              "jeux/sega-dreamcast/crazy-taxi/screenshots/1.jpg"
@@ -3955,6 +4054,12 @@
                                                          ],
                                                    "v":  "jeux/sega-megadrive/comix-zone/vignette.jpg"
                                                },
+                 "SEGA SATURN|ASTAL":  {
+                                           "s":  [
+                                                     "jeux/sega-saturn/astal/screenshots/1.jpg"
+                                                 ],
+                                           "v":  "jeux/sega-saturn/astal/vignette.jpg"
+                                       },
                  "SEGA MEGADRIVE|MICKEY MANIA: THE TIMELESS ADVENTURES":  {
                                                                               "s":  [
                                                                                         "jeux/sega-megadrive/mickey-mania-the-timeless-adventures/screenshots/1.jpg"
@@ -4127,12 +4232,12 @@
                                                                  ],
                                                            "v":  "jeux/sega-megadrive/super-fantasy-zone/vignette.jpg"
                                                        },
-                 "SONY PLAYSTATION|GRAN TURISMO 2":  {
-                                                         "s":  [
-                                                                   "jeux/sony-playstation/gran-turismo-2/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sony-playstation/gran-turismo-2/vignette.jpg"
-                                                     },
+                 "SEGA DREAMCAST|STAR WARS: EPISODE I: RACER":  {
+                                                                    "s":  [
+                                                                              "jeux/sega-dreamcast/star-wars-episode-i-racer/screenshots/1.jpg"
+                                                                          ],
+                                                                    "v":  "jeux/sega-dreamcast/star-wars-episode-i-racer/vignette.jpg"
+                                                                },
                  "NINTENDO SUPER NES|KIRBY SUPER STAR":  {
                                                              "s":  [
                                                                        "jeux/nintendo-super-nes/kirby-super-star/screenshots/1.jpg"
@@ -4159,6 +4264,21 @@
                                                               ],
                                                         "v":  "jeux/sega-dreamcast/project-justice/vignette.jpg"
                                                     },
+                 "SEGA CD|SNATCHER":  {
+                                          "s":  [
+                                                    "jeux/sega-cd/snatcher/screenshots/1.jpg"
+                                                ],
+                                          "v":  "jeux/sega-cd/snatcher/vignette.jpg"
+                                      },
+                 "NEC PC-ENGINE CD|YS BOOK I \u0026 II":  {
+                                                              "s":  [
+                                                                        "jeux/nec-pc-engine-cd/ys-book-i-ii/screenshots/1.jpg",
+                                                                        "jeux/nec-pc-engine-cd/ys-book-i-ii/screenshots/2.jpg",
+                                                                        "jeux/nec-pc-engine-cd/ys-book-i-ii/screenshots/3.jpg",
+                                                                        "jeux/nec-pc-engine-cd/ys-book-i-ii/screenshots/4.jpg"
+                                                                    ],
+                                                              "v":  "jeux/nec-pc-engine-cd/ys-book-i-ii/vignette.jpg"
+                                                          },
                  "SEGA MEGADRIVE|HAUNTING STARRING POLTERGUY":  {
                                                                     "s":  [
                                                                               "jeux/sega-megadrive/haunting-starring-polterguy/screenshots/1.jpg"
@@ -4177,6 +4297,13 @@
                                                                                 ],
                                                                           "v":  "jeux/nintendo-64/the-legend-of-zelda-ocarina-of-time/vignette.jpg"
                                                                       },
+                 "NEC PC-ENGINE CD|KAZE KIRI: NINJA ACTION":  {
+                                                                  "s":  [
+                                                                            "jeux/nec-pc-engine-cd/kaze-kiri-ninja-action/screenshots/1.jpg",
+                                                                            "jeux/nec-pc-engine-cd/kaze-kiri-ninja-action/screenshots/2.jpg"
+                                                                        ],
+                                                                  "v":  "jeux/nec-pc-engine-cd/kaze-kiri-ninja-action/vignette.jpg"
+                                                              },
                  "SNK NEO-GEO|SAMURAI SHODOWN V SPECIAL":  {
                                                                "s":  [
                                                                          "jeux/snk-neo-geo/samurai-shodown-v-special/screenshots/1.jpg",
@@ -4291,12 +4418,12 @@
                                                  ],
                                            "v":  "jeux/3do/cannon-fodder/vignette.jpg"
                                        },
-                 "AMSTRAD CPC|GAUNTLET":  {
-                                              "s":  [
-                                                        "jeux/amstrad-cpc/gauntlet/screenshots/1.png"
-                                                    ],
-                                              "v":  "jeux/amstrad-cpc/gauntlet/vignette.jpg"
-                                          },
+                 "3DO|RETURN FIRE":  {
+                                         "s":  [
+
+                                               ],
+                                         "v":  "jeux/3do/return-fire/vignette.jpg"
+                                     },
                  "NINTENDO SUPER NES|MORTAL KOMBAT":  {
                                                           "s":  [
                                                                     "jeux/nintendo-super-nes/mortal-kombat/screenshots/1.jpg"
