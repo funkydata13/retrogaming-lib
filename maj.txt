@@ -1,3 +1,4 @@
+27/12/2026 - Amélioration contenu et mise en page des fiches des machines + caractéristiques techniques. 
 27/12/2026 - MAJ Neo Geo + Avis + Manuels | MAJ Amstrad CPC+NES (Manuels) | Ajout Gameboy Color
 26/12/2026 - Ajout Nintendo Game Boy | Vidéos et corrections PC-Engine CD et Atari Jaguar | Ajout Mega CD.
 25/12/2026 - Séparation de l'Amiga en deux machines ECS (pré 1200) puis AGA (post 1200) | Ajout PC-Engine CD et Atari Jaguar | Description aux jeux.

@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La liste rétrogaming de funkydata</title>
+<title>Librairie RETRO-FUNKY</title>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#10122b;--card:#1c1f45;--line:#343873;--ink:#f3f2ff;--soft:#aeadd6;--or:#ffc53d;--cyan:#4fd8e8;--rose:#ff6b8b}
@@ -39,4 +39,15 @@ dl{margin:0}dt{color:var(--soft);font-size:.8rem;text-transform:uppercase}dd{mar
 iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
 @media(max-width:700px){.fiche{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.pic{height:180px}.jaquette{max-width:260px;margin-inline:auto}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
+.haut{display:flex;gap:28px;align-items:center}.haut .text{flex:1;max-width:none}
+.haut img{width:300px;max-height:240px;object-fit:contain;margin:14px 0 0 auto}
+summary{padding:8px 0}
+.sortie{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0;padding:12px 14px;border-radius:8px;background:#2d2a6e;border-left:5px solid var(--or)}
+.sortie b{color:var(--or);margin-right:6px}
+.date,.mention{padding:2px 12px;border-radius:20px;background:#10122b}
+.mention{background:var(--rose);color:#10122b;font-weight:600}
+.rang{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 14px;border-top:1px solid var(--line)}
+.rang b{color:var(--cyan);font:700 1rem 'Chakra Petch',sans-serif}
+.rang ul{margin:0;padding-left:18px}.rang li::marker{color:var(--line)}
+@media(max-width:700px){.haut{flex-direction:column-reverse}.haut img{width:100%;margin:14px auto 0}.rang{grid-template-columns:1fr;gap:4px}}
 </style></head><body><nav></nav><main>Chargement…</main><script src="config.js"></script><script src="app.js"></script></body></html>

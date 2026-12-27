@@ -26,13 +26,33 @@ function accueil(){
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
   $('main').innerHTML='<h1>Liste des machines</h1>'+(N.length?`<details class="intro"><summary>Mises à jour</summary><ul>${N.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>`:'')+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
+// Met en forme la fiche technique : une information par ligne de la cellule
+function technique(texte){
+  const L=String(texte||'').split('\n').map(l=>l.trim()).filter(Boolean);
+  const morceaux=t=>t.split(/\s+(?:-|\|\||\|)\s+/).filter(Boolean);
+  let dates='',rangs='';
+  L.forEach((l,i)=>{
+    if(/^sortie/i.test(l)){
+      dates=morceaux(l.replace(/^sortie(\s+(le|en))?\s*:?\s*/i,'')).map(x=>`<span class="${/\d/.test(x)?'date':'mention'}">${esc(x)}</span>`).join('');
+      return;
+    }
+    const m=l.match(/^(CPU|GPU|SPU|PSU|Co-CPU|Co-Proc)\b\s*:?\s*/i);
+    const nom=m?m[1]:(i==L.length-1?'Support':'');
+    const reste=m?l.slice(m[0].length):l.replace(/^supports?\s*:?\s*/i,'');
+    rangs+=`<div class="rang"><b>${esc(nom)}</b><ul>${morceaux(reste).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`;
+  });
+  return (dates?`<div class="sortie"><b>Sortie</b>${dates}</div>`:'')+rangs;
+}
 // Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
 const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
 function machine(nom){
   const m=M.find(x=>x.machine==nom);if(!m)return accueil();
   const L=J.filter(j=>j.machine==nom),G=[...new Set(L.flatMap(j=>j.genre.split(/ - |;/).map(s=>s.trim())).filter(Boolean))].sort();
   nav(nom);
-  $('main').innerHTML=`<h1>${esc(nom)}</h1><div class="intro"><p class="text">${esc(m.presentation)}</p><details><summary>Matériel</summary><p class="text">${esc(m.materiel)}</p></details></div>
+  const photo=I.machines[nom];
+  $('main').innerHTML=`<h1>${esc(nom)}</h1>`+
+  (m.presentation||photo?`<div class="intro haut">${m.presentation?`<p class="text">${esc(m.presentation)}</p>`:''}${photo?`<img src="${esc(photo)}" alt="${esc(nom)}">`:''}</div>`:'')+
+  (m.materiel?`<details class="intro"><summary>Matériel</summary>${technique(m.materiel)}</details>`:'')+`
   <p class="filtres"><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select></p><div id="l"></div>`;
   const draw=()=>{
     const q=$('main input').value.toLowerCase(),g=$('#g').value;

@@ -92,6 +92,12 @@
                                                           ],
                                                     "v":  "jeux/sega-master-system/rampage/vignette.jpg"
                                                 },
+                 "SEGA SATURN|FIGHTERS MEGAMIX":  {
+                                                      "s":  [
+                                                                "jeux/sega-saturn/fighters-megamix/screenshots/1.jpg"
+                                                            ],
+                                                      "v":  "jeux/sega-saturn/fighters-megamix/vignette.jpg"
+                                                  },
                  "SEGA SATURN|X-MEN: CHILDREN OF THE ATOM":  {
                                                                  "s":  [
                                                                            "jeux/sega-saturn/x-men-children-of-the-atom/screenshots/1.jpg"
@@ -838,12 +844,6 @@
                                                     ],
                                               "v":  "jeux/amstrad-cpc/commando/vignette.jpg"
                                           },
-                 "NINTENDO GAME BOY|CHOPLIFTER II: RESCUE SURVIVE":  {
-                                                                         "s":  [
-                                                                                   "jeux/nintendo-game-boy/choplifter-ii-rescue-survive/screenshots/1.jpg"
-                                                                               ],
-                                                                         "v":  "jeux/nintendo-game-boy/choplifter-ii-rescue-survive/vignette.jpg"
-                                                                     },
                  "SEGA MEGADRIVE|CRACK DOWN":  {
                                                    "s":  [
                                                              "jeux/sega-megadrive/crack-down/screenshots/1.jpg"
@@ -1026,6 +1026,12 @@
                                                              ],
                                                        "v":  "jeux/nintendo-game-boy/mega-man-ii/vignette.jpg"
                                                    },
+                 "NINTENDO GAME BOY|CHOPLIFTER II: RESCUE SURVIVE":  {
+                                                                         "s":  [
+                                                                                   "jeux/nintendo-game-boy/choplifter-ii-rescue-survive/screenshots/1.jpg"
+                                                                               ],
+                                                                         "v":  "jeux/nintendo-game-boy/choplifter-ii-rescue-survive/vignette.jpg"
+                                                                     },
                  "SEGA SATURN|PANZER DRAGOON SAGA":  {
                                                          "s":  [
                                                                    "jeux/sega-saturn/panzer-dragoon-saga/screenshots/1.jpg"
@@ -1240,6 +1246,14 @@
                                                             ],
                                                       "v":  "jeux/sega-dreamcast/hydro-thunder/vignette.jpg"
                                                   },
+                 "SNK NEO-GEO|PREHISTORIC ISLE 2":  {
+                                                        "s":  [
+                                                                  "jeux/snk-neo-geo/prehistoric-isle-2/screenshots/1.jpg",
+                                                                  "jeux/snk-neo-geo/prehistoric-isle-2/screenshots/2.jpg",
+                                                                  "jeux/snk-neo-geo/prehistoric-isle-2/screenshots/3.jpg"
+                                                              ],
+                                                        "v":  "jeux/snk-neo-geo/prehistoric-isle-2/vignette.jpg"
+                                                    },
                  "SEGA SATURN|THE LEGEND OF OASIS":  {
                                                          "s":  [
                                                                    "jeux/sega-saturn/the-legend-of-oasis/screenshots/1.jpg"
@@ -1359,12 +1373,6 @@
                                                                                ],
                                                                          "v":  "jeux/nintendo-game-boy/the-king-of-fighters-95/vignette.jpg"
                                                                      },
-                 "SEGA MEGADRIVE|ALISIA DRAGOON":  {
-                                                       "s":  [
-                                                                 "jeux/sega-megadrive/alisia-dragoon/screenshots/1.jpg"
-                                                             ],
-                                                       "v":  "jeux/sega-megadrive/alisia-dragoon/vignette.jpg"
-                                                   },
                  "NINTENDO GAME BOY COLOR|LOONEY TUNES COLLECTOR: MARTIAN REVENGE!":  {
                                                                                           "s":  [
                                                                                                     "jeux/nintendo-game-boy-color/looney-tunes-collector-martian-revenge/screenshots/1.jpg"
@@ -2042,6 +2050,12 @@
                                                                                       ],
                                                                                 "v":  "jeux/nec-pc-engine-cd/spriggan-mark-2-re-terraform-project/vignette.jpg"
                                                                             },
+                 "NINTENDO SUPER NES|WORLD HEROES 2":  {
+                                                           "s":  [
+                                                                     "jeux/nintendo-super-nes/world-heroes-2/screenshots/1.jpg"
+                                                                 ],
+                                                           "v":  "jeux/nintendo-super-nes/world-heroes-2/vignette.jpg"
+                                                       },
                  "NINTENDO NES|KABUKI QUANTUM FIGHTER":  {
                                                              "s":  [
                                                                        "jeux/nintendo-nes/kabuki-quantum-fighter/screenshots/1.jpg"
@@ -2481,6 +2495,14 @@
                                                                              ],
                                                                        "v":  "jeux/nintendo-game-boy/metroid-ii-return-of-samus/vignette.jpg"
                                                                    },
+                 "SNK NEO-GEO|MONEY PUZZLE EXCHANGER":  {
+                                                            "s":  [
+                                                                      "jeux/snk-neo-geo/money-puzzle-exchanger/screenshots/1.jpg",
+                                                                      "jeux/snk-neo-geo/money-puzzle-exchanger/screenshots/2.jpg",
+                                                                      "jeux/snk-neo-geo/money-puzzle-exchanger/screenshots/3.jpg"
+                                                                  ],
+                                                            "v":  "jeux/snk-neo-geo/money-puzzle-exchanger/vignette.jpg"
+                                                        },
                  "NINTENDO GAME BOY COLOR|THE LEGEND OF ZELDA: ORACLE OF SEASONS":  {
                                                                                         "s":  [
                                                                                                   "jeux/nintendo-game-boy-color/the-legend-of-zelda-oracle-of-seasons/screenshots/1.jpg"
@@ -3224,12 +3246,12 @@
                                                             ],
                                                       "v":  "jeux/nec-pc-engine/blazing-lazers/vignette.jpg"
                                                   },
-                 "NINTENDO GAME BOY|AVENGING SPIRIT":  {
-                                                           "s":  [
-                                                                     "jeux/nintendo-game-boy/avenging-spirit/screenshots/1.jpg"
-                                                                 ],
-                                                           "v":  "jeux/nintendo-game-boy/avenging-spirit/vignette.jpg"
-                                                       },
+                 "SEGA MEGADRIVE|ALISIA DRAGOON":  {
+                                                       "s":  [
+                                                                 "jeux/sega-megadrive/alisia-dragoon/screenshots/1.jpg"
+                                                             ],
+                                                       "v":  "jeux/sega-megadrive/alisia-dragoon/vignette.jpg"
+                                                   },
                  "COMMODORE AMIGA|EYE OF THE BEHOLDER II: THE LEGEND OF DARKMOON":  {
                                                                                         "s":  [
                                                                                                   "jeux/commodore-amiga/eye-of-the-beholder-ii-the-legend-of-darkmoon/screenshots/1.jpg"
@@ -3279,6 +3301,12 @@
                                                                 ],
                                                           "v":  "jeux/nec-pc-engine/super-star-soldier/vignette.jpg"
                                                       },
+                 "NINTENDO GAME BOY|AVENGING SPIRIT":  {
+                                                           "s":  [
+                                                                     "jeux/nintendo-game-boy/avenging-spirit/screenshots/1.jpg"
+                                                                 ],
+                                                           "v":  "jeux/nintendo-game-boy/avenging-spirit/vignette.jpg"
+                                                       },
                  "SEGA MASTER SYSTEM|MONTEZUMA\u0027S REVENGE FEATURING PANAMA JOE":  {
                                                                                           "s":  [
                                                                                                     "jeux/sega-master-system/montezuma-s-revenge-featuring-panama-joe/screenshots/1.jpg"
@@ -4196,6 +4224,13 @@
                                                             ],
                                                       "v":  "jeux/snk-neo-geo/the-last-blade-2/vignette.jpg"
                                                   },
+                 "SNK NEO-GEO|TWINKLE STAR SPRITES":  {
+                                                          "s":  [
+                                                                    "jeux/snk-neo-geo/twinkle-star-sprites/screenshots/1.jpg",
+                                                                    "jeux/snk-neo-geo/twinkle-star-sprites/screenshots/2.jpg"
+                                                                ],
+                                                          "v":  "jeux/snk-neo-geo/twinkle-star-sprites/vignette.jpg"
+                                                      },
                  "COMMODORE C64|AZTEC CHALLENGE":  {
                                                        "s":  [
                                                                  "jeux/commodore-c64/aztec-challenge/screenshots/1.jpg"
@@ -4277,12 +4312,13 @@
                                                   ],
                                             "v":  "jeux/sega-dreamcast/rez/vignette.jpg"
                                         },
-                 "NINTENDO SUPER NES|WORLD HEROES 2":  {
-                                                           "s":  [
-                                                                     "jeux/nintendo-super-nes/world-heroes-2/screenshots/1.jpg"
-                                                                 ],
-                                                           "v":  "jeux/nintendo-super-nes/world-heroes-2/vignette.jpg"
-                                                       },
+                 "SNK NEO-GEO|CAPTAIN TOMADAY":  {
+                                                     "s":  [
+                                                               "jeux/snk-neo-geo/captain-tomaday/screenshots/1.jpg",
+                                                               "jeux/snk-neo-geo/captain-tomaday/screenshots/2.jpg"
+                                                           ],
+                                                     "v":  "jeux/snk-neo-geo/captain-tomaday/vignette.jpg"
+                                                 },
                  "COMMODORE C64|WINTER GAMES":  {
                                                     "s":  [
                                                               "jeux/commodore-c64/winter-games/screenshots/1.jpg"
@@ -4750,11 +4786,12 @@
                                                                                 ],
                                                                           "v":  "jeux/nintendo-64/the-legend-of-zelda-ocarina-of-time/vignette.jpg"
                                                                       },
-                 "SEGA SATURN|FIGHTERS MEGAMIX":  {
+                 "SNK NEO-GEO|MAGICAL DROP III":  {
                                                       "s":  [
-                                                                "jeux/sega-saturn/fighters-megamix/screenshots/1.jpg"
+                                                                "jeux/snk-neo-geo/magical-drop-iii/screenshots/1.jpg",
+                                                                "jeux/snk-neo-geo/magical-drop-iii/screenshots/2.jpg"
                                                             ],
-                                                      "v":  "jeux/sega-saturn/fighters-megamix/vignette.jpg"
+                                                      "v":  "jeux/snk-neo-geo/magical-drop-iii/vignette.jpg"
                                                   },
                  "NEC PC-ENGINE CD|KAZE KIRI: NINJA ACTION":  {
                                                                   "s":  [
