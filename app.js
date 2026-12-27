@@ -45,6 +45,13 @@ function technique(texte){
 }
 // Ordre d'affichage des classements : Top, Excellent, Mentions, puis le reste
 const ordre=r=>{const i=['TOP','EXC','MEN'].indexOf(r.trim().slice(0,3).toUpperCase());return i<0?9:i};
+// Filtres sur la colonne joueurs : "1 joueur", "2 joueurs [C]", "6 joueurs [V]"
+const MODES={
+  solo:['1 joueur seulement',t=>/^\s*1\s*joueur\s*$/i.test(t)],
+  multi:['Tous les multijoueurs',t=>/\[[CV]\]|[2-9]|\d\d|X/i.test(t)],
+  coop:['Coopération',t=>/\[[^\]]*C[^\]]*\]/i.test(t)],
+  versus:['Versus',t=>/\[[^\]]*V[^\]]*\]/i.test(t)]
+};
 function machine(nom){
   const m=M.find(x=>x.machine==nom);if(!m)return accueil();
   const L=J.filter(j=>j.machine==nom),G=[...new Set(L.flatMap(j=>j.genre.split(/ - |;/).map(s=>s.trim())).filter(Boolean))].sort();
@@ -53,13 +60,13 @@ function machine(nom){
   $('main').innerHTML=`<h1>${esc(nom)}</h1>`+
   (m.presentation||photo?`<div class="intro haut">${m.presentation?`<p class="text">${esc(m.presentation)}</p>`:''}${photo?`<img src="${esc(photo)}" alt="${esc(nom)}">`:''}</div>`:'')+
   (m.materiel?`<details class="intro"><summary>Matériel</summary>${technique(m.materiel)}</details>`:'')+`
-  <p class="filtres"><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select></p><div id="l"></div>`;
+  <p class="filtres"><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select> <select id="n" aria-label="Nombre de joueurs"><option value="">Tous les modes</option>${Object.entries(MODES).map(([k,[t]])=>`<option value="${k}">${t}</option>`).join('')}</select></p><div id="l"></div>`;
   const draw=()=>{
-    const q=$('main input').value.toLowerCase(),g=$('#g').value;
-    const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g)));
+    const q=$('main input').value.toLowerCase(),g=$('#g').value,n=$('#n').value;
+    const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g))&&(!n||MODES[n][1](j.joueurs)));
     $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
   };
-  $('main input').oninput=$('#g').onchange=draw;draw();
+  $('main input').oninput=$('#g').onchange=$('#n').onchange=draw;draw();
 }
 function fiche(n){
   const j=J[n];if(!j)return accueil();
