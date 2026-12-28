@@ -14,6 +14,7 @@
                      "NINTENDO GAME BOY COLOR":  "jeux/nintendo-game-boy-color/image.png",
                      "NINTENDO NES":  "jeux/nintendo-nes/image.png",
                      "SEGA SATURN":  "jeux/sega-saturn/image.png",
+                     "NINTENDO GAME BOY ADVANCE":  "jeux/nintendo-game-boy-advance/image.png",
                      "SONY PLAYSTATION":  "jeux/sony-playstation/image.png",
                      "ATARI JAGUAR":  "jeux/atari-jaguar/image.png",
                      "NEC PC-ENGINE CD":  "jeux/nec-pc-engine-cd/image.png",
@@ -42,6 +43,12 @@
                                                                     ],
                                                               "v":  "jeux/commodore-amiga-aga/brian-the-lion/vignette.jpg"
                                                           },
+                 "NINTENDO GAME BOY ADVANCE|GUNSTAR SUPER HEROES":  {
+                                                                        "s":  [
+                                                                                  "jeux/nintendo-game-boy-advance/gunstar-super-heroes/screenshots/1.jpg"
+                                                                              ],
+                                                                        "v":  "jeux/nintendo-game-boy-advance/gunstar-super-heroes/vignette.jpg"
+                                                                    },
                  "SEGA MEGADRIVE|THUNDER FORCE III":  {
                                                           "s":  [
                                                                     "jeux/sega-megadrive/thunder-force-iii/screenshots/1.jpg"
@@ -98,12 +105,24 @@
                                                             ],
                                                       "v":  "jeux/sega-saturn/fighters-megamix/vignette.jpg"
                                                   },
-                 "SEGA SATURN|X-MEN: CHILDREN OF THE ATOM":  {
-                                                                 "s":  [
-                                                                           "jeux/sega-saturn/x-men-children-of-the-atom/screenshots/1.jpg"
-                                                                       ],
-                                                                 "v":  "jeux/sega-saturn/x-men-children-of-the-atom/vignette.jpg"
-                                                             },
+                 "NINTENDO GAME BOY ADVANCE|STREET FIGHTER ALPHA 3":  {
+                                                                          "s":  [
+                                                                                    "jeux/nintendo-game-boy-advance/street-fighter-alpha-3/screenshots/1.jpg"
+                                                                                ],
+                                                                          "v":  "jeux/nintendo-game-boy-advance/street-fighter-alpha-3/vignette.jpg"
+                                                                      },
+                 "SEGA MEGADRIVE|ELEMENTAL MASTER":  {
+                                                         "s":  [
+                                                                   "jeux/sega-megadrive/elemental-master/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-megadrive/elemental-master/vignette.jpg"
+                                                     },
+                 "NINTENDO GAME BOY ADVANCE|MEGA MAN ZERO 3":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-game-boy-advance/mega-man-zero-3/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-game-boy-advance/mega-man-zero-3/vignette.jpg"
+                                                               },
                  "SONY PLAYSTATION|PARASITE EVE II":  {
                                                           "s":  [
                                                                     "jeux/sony-playstation/parasite-eve-ii/screenshots/1.jpg",
@@ -113,6 +132,12 @@
                                                                 ],
                                                           "v":  "jeux/sony-playstation/parasite-eve-ii/vignette.jpg"
                                                       },
+                 "NINTENDO GAME BOY ADVANCE|SUPER MARIO ADVANCE 3: YOSHI\u0027S ISLAND":  {
+                                                                                              "s":  [
+                                                                                                        "jeux/nintendo-game-boy-advance/super-mario-advance-3-yoshi-s-island/screenshots/1.jpg"
+                                                                                                    ],
+                                                                                              "v":  "jeux/nintendo-game-boy-advance/super-mario-advance-3-yoshi-s-island/vignette.jpg"
+                                                                                          },
                  "SEGA DREAMCAST|PHANTASY STAR ONLINE VER. 2":  {
                                                                     "s":  [
                                                                               "jeux/sega-dreamcast/phantasy-star-online-ver-2/screenshots/1.jpg"
@@ -211,6 +236,12 @@
                                                          ],
                                                    "v":  "jeux/sega-megadrive/comix-zone/vignette.jpg"
                                                },
+                 "SEGA MEGADRIVE|THE STORY OF THOR":  {
+                                                          "s":  [
+                                                                    "jeux/sega-megadrive/the-story-of-thor/screenshots/1.jpg"
+                                                                ],
+                                                          "v":  "jeux/sega-megadrive/the-story-of-thor/vignette.jpg"
+                                                      },
                  "SEGA 32X|TEMPO":  {
                                         "s":  [
                                                   "jeux/sega-32x/tempo/screenshots/1.jpg"
@@ -264,6 +295,16 @@
                                                                  ],
                                                            "v":  "jeux/nec-pc-engine/bonk-s-revenge/vignette.jpg"
                                                        },
+                 "SEGA CD|ROBO ALESTE":  {
+                                             "s":  [
+                                                       "jeux/sega-cd/robo-aleste/screenshots/1.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/2.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/3.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/4.jpg",
+                                                       "jeux/sega-cd/robo-aleste/screenshots/5.jpg"
+                                                   ],
+                                             "v":  "jeux/sega-cd/robo-aleste/vignette.jpg"
+                                         },
                  "SEGA SATURN|ROAD RASH":  {
                                                "s":  [
                                                          "jeux/sega-saturn/road-rash/screenshots/1.jpg"
@@ -299,6 +340,12 @@
                                                                                              ],
                                                                                        "v":  "jeux/commodore-c64/pitfall-pitfall-harry-s-jungle-adventure/vignette.jpg"
                                                                                    },
+                 "SEGA CD|SHINING FORCE CD":  {
+                                                  "s":  [
+                                                            "jeux/sega-cd/shining-force-cd/screenshots/1.jpg"
+                                                        ],
+                                                  "v":  "jeux/sega-cd/shining-force-cd/vignette.jpg"
+                                              },
                  "NINTENDO 64|TUROK 2: SEEDS OF EVIL":  {
                                                             "s":  [
                                                                       "jeux/nintendo-64/turok-2-seeds-of-evil/screenshots/1.jpg"
@@ -335,12 +382,12 @@
                                                           ],
                                                     "v":  "jeux/commodore-c64/enduro-racer/vignette.jpg"
                                                 },
-                 "SEGA MEGADRIVE|VECTORMAN":  {
-                                                  "s":  [
-                                                            "jeux/sega-megadrive/vectorman/screenshots/1.jpg"
-                                                        ],
-                                                  "v":  "jeux/sega-megadrive/vectorman/vignette.jpg"
-                                              },
+                 "NINTENDO GAME BOY ADVANCE|SUPER MARIO ADVANCE 2: SUPER MARIO WORLD":  {
+                                                                                            "s":  [
+                                                                                                      "jeux/nintendo-game-boy-advance/super-mario-advance-2-super-mario-world/screenshots/1.jpg"
+                                                                                                  ],
+                                                                                            "v":  "jeux/nintendo-game-boy-advance/super-mario-advance-2-super-mario-world/vignette.jpg"
+                                                                                        },
                  "SONY PLAYSTATION|MEGA MAN X4":  {
                                                       "s":  [
                                                                 "jeux/sony-playstation/mega-man-x4/screenshots/1.jpg",
@@ -350,12 +397,18 @@
                                                             ],
                                                       "v":  "jeux/sony-playstation/mega-man-x4/vignette.jpg"
                                                   },
-                 "COMMODORE AMIGA|RAILROAD TYCOON":  {
-                                                         "s":  [
-                                                                   "jeux/commodore-amiga/railroad-tycoon/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/commodore-amiga/railroad-tycoon/vignette.jpg"
-                                                     },
+                 "NINTENDO GAME BOY ADVANCE|GOLDEN SUN":  {
+                                                              "s":  [
+                                                                        "jeux/nintendo-game-boy-advance/golden-sun/screenshots/1.jpg"
+                                                                    ],
+                                                              "v":  "jeux/nintendo-game-boy-advance/golden-sun/vignette.jpg"
+                                                          },
+                 "NINTENDO GAME BOY ADVANCE|MARIO \u0026 LUIGI: SUPERSTAR SAGA":  {
+                                                                                      "s":  [
+                                                                                                "jeux/nintendo-game-boy-advance/mario-luigi-superstar-saga/screenshots/1.jpg"
+                                                                                            ],
+                                                                                      "v":  "jeux/nintendo-game-boy-advance/mario-luigi-superstar-saga/vignette.jpg"
+                                                                                  },
                  "NINTENDO GAMECUBE|TALES OF SYMPHONIA":  {
                                                               "s":  [
                                                                         "jeux/nintendo-gamecube/tales-of-symphonia/screenshots/1.jpg"
@@ -478,12 +531,12 @@
                                                                                          ],
                                                                                    "v":  "jeux/sega-master-system/land-of-illusion-starring-mickey-mouse/vignette.jpg"
                                                                                },
-                 "SEGA MEGADRIVE|STREETS OF RAGE":  {
-                                                        "s":  [
-                                                                  "jeux/sega-megadrive/streets-of-rage/screenshots/1.png"
-                                                              ],
-                                                        "v":  "jeux/sega-megadrive/streets-of-rage/vignette.jpg"
-                                                    },
+                 "NINTENDO GAME BOY|THE KING OF FIGHTERS \u002795":  {
+                                                                         "s":  [
+                                                                                   "jeux/nintendo-game-boy/the-king-of-fighters-95/screenshots/1.jpg"
+                                                                               ],
+                                                                         "v":  "jeux/nintendo-game-boy/the-king-of-fighters-95/vignette.jpg"
+                                                                     },
                  "NEC PC-ENGINE|BONK\u0027S ADVENTURE":  {
                                                              "s":  [
                                                                        "jeux/nec-pc-engine/bonk-s-adventure/screenshots/1.jpg"
@@ -514,16 +567,12 @@
                                                                          ],
                                                                    "v":  "jeux/nintendo-nes/abadox-the-deadly-inner-war/vignette.jpg"
                                                                },
-                 "SEGA CD|ROBO ALESTE":  {
-                                             "s":  [
-                                                       "jeux/sega-cd/robo-aleste/screenshots/1.jpg",
-                                                       "jeux/sega-cd/robo-aleste/screenshots/2.jpg",
-                                                       "jeux/sega-cd/robo-aleste/screenshots/3.jpg",
-                                                       "jeux/sega-cd/robo-aleste/screenshots/4.jpg",
-                                                       "jeux/sega-cd/robo-aleste/screenshots/5.jpg"
-                                                   ],
-                                             "v":  "jeux/sega-cd/robo-aleste/vignette.jpg"
-                                         },
+                 "NINTENDO GAME BOY ADVANCE|THE LEGEND OF ZELDA: A LINK TO THE PAST AND FOUR SWORDS":  {
+                                                                                                           "s":  [
+                                                                                                                     "jeux/nintendo-game-boy-advance/the-legend-of-zelda-a-link-to-the-past-and-four-swords/screenshots/1.jpg"
+                                                                                                                 ],
+                                                                                                           "v":  "jeux/nintendo-game-boy-advance/the-legend-of-zelda-a-link-to-the-past-and-four-swords/vignette.jpg"
+                                                                                                       },
                  "COMMODORE AMIGA|SID MEIER\u0027S CIVILIZATION":  {
                                                                        "s":  [
                                                                                  "jeux/commodore-amiga/sid-meier-s-civilization/screenshots/1.jpg"
@@ -570,6 +619,14 @@
                                                         ],
                                                   "v":  "jeux/snk-neo-geo/blazing-star/vignette.jpg"
                                               },
+                 "NINTENDO GAME BOY ADVANCE|WARIOWARE: TWISTED!":  {
+                                                                       "s":  [
+                                                                                 "jeux/nintendo-game-boy-advance/warioware-twisted/screenshots/1.jpg",
+                                                                                 "jeux/nintendo-game-boy-advance/warioware-twisted/screenshots/2.jpg",
+                                                                                 "jeux/nintendo-game-boy-advance/warioware-twisted/screenshots/3.jpg"
+                                                                             ],
+                                                                       "v":  "jeux/nintendo-game-boy-advance/warioware-twisted/vignette.jpg"
+                                                                   },
                  "SEGA MASTER SYSTEM|TIME SOLDIERS":  {
                                                           "s":  [
                                                                     "jeux/sega-master-system/time-soldiers/screenshots/1.jpg"
@@ -618,6 +675,14 @@
                                                       ],
                                                 "v":  "jeux/nintendo-nes/duck-hunt/vignette.jpg"
                                             },
+                 "NINTENDO GAME BOY ADVANCE|RHYTHM TENGOKU":  {
+                                                                  "s":  [
+                                                                            "jeux/nintendo-game-boy-advance/rhythm-tengoku/screenshots/1.jpg",
+                                                                            "jeux/nintendo-game-boy-advance/rhythm-tengoku/screenshots/2.jpg",
+                                                                            "jeux/nintendo-game-boy-advance/rhythm-tengoku/screenshots/3.jpg"
+                                                                        ],
+                                                                  "v":  "jeux/nintendo-game-boy-advance/rhythm-tengoku/vignette.jpg"
+                                                              },
                  "NINTENDO GAME BOY|CHOPLIFTER III":  {
                                                           "s":  [
                                                                     "jeux/nintendo-game-boy/choplifter-iii/screenshots/1.jpg"
@@ -734,6 +799,12 @@
                                                              ],
                                                        "v":  "jeux/nec-pc-engine-cd/monster-lair/vignette.jpg"
                                                    },
+                 "SEGA MEGADRIVE|GHOSTBUSTERS":  {
+                                                     "s":  [
+                                                               "jeux/sega-megadrive/ghostbusters/screenshots/1.jpg"
+                                                           ],
+                                                     "v":  "jeux/sega-megadrive/ghostbusters/vignette.jpg"
+                                                 },
                  "NINTENDO GAME BOY|KID DRACULA":  {
                                                        "s":  [
                                                                  "jeux/nintendo-game-boy/kid-dracula/screenshots/1.jpg"
@@ -789,12 +860,12 @@
                                                             ],
                                                       "v":  "jeux/commodore-amiga/oil-imperium/vignette.jpg"
                                                   },
-                 "ATARI JAGUAR|IRON SOLDIER 2":  {
-                                                     "s":  [
-                                                               "jeux/atari-jaguar/iron-soldier-2/screenshots/1.jpg"
-                                                           ],
-                                                     "v":  "jeux/atari-jaguar/iron-soldier-2/vignette.jpg"
-                                                 },
+                 "NINTENDO GAME BOY ADVANCE|HARVEST MOON: FRIENDS OF MINERAL TOWN":  {
+                                                                                         "s":  [
+                                                                                                   "jeux/nintendo-game-boy-advance/harvest-moon-friends-of-mineral-town/screenshots/1.jpg"
+                                                                                               ],
+                                                                                         "v":  "jeux/nintendo-game-boy-advance/harvest-moon-friends-of-mineral-town/vignette.jpg"
+                                                                                     },
                  "COMMODORE AMIGA|CANNON FODDER":  {
                                                        "s":  [
                                                                  "jeux/commodore-amiga/cannon-fodder/screenshots/1.jpg",
@@ -814,6 +885,13 @@
                                                                     ],
                                                               "v":  "jeux/nintendo-super-nes/super-punch-out/vignette.jpg"
                                                           },
+                 "NINTENDO GAME BOY ADVANCE|FIRE EMBLEM":  {
+                                                               "s":  [
+                                                                         "jeux/nintendo-game-boy-advance/fire-emblem/screenshots/1.jpg",
+                                                                         "jeux/nintendo-game-boy-advance/fire-emblem/screenshots/2.jpg"
+                                                                     ],
+                                                               "v":  "jeux/nintendo-game-boy-advance/fire-emblem/vignette.jpg"
+                                                           },
                  "SEGA MASTER SYSTEM|OPERATION WOLF":  {
                                                            "s":  [
                                                                      "jeux/sega-master-system/operation-wolf/screenshots/1.jpg"
@@ -844,6 +922,16 @@
                                                     ],
                                               "v":  "jeux/amstrad-cpc/commando/vignette.jpg"
                                           },
+                 "NINTENDO GAME BOY ADVANCE|KIRBY: NIGHTMARE IN DREAM LAND":  {
+                                                                                  "s":  [
+                                                                                            "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/screenshots/1.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/screenshots/2.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/screenshots/3.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/screenshots/4.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/screenshots/5.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/nintendo-game-boy-advance/kirby-nightmare-in-dream-land/vignette.jpg"
+                                                                              },
                  "SEGA MEGADRIVE|CRACK DOWN":  {
                                                    "s":  [
                                                              "jeux/sega-megadrive/crack-down/screenshots/1.jpg"
@@ -856,6 +944,16 @@
                                                          ],
                                                    "v":  "jeux/sega-master-system/r-type/vignette.jpg"
                                                },
+                 "NINTENDO GAME BOY ADVANCE|GOLDEN SUN: THE LOST AGE":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/screenshots/1.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/screenshots/2.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/screenshots/3.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/screenshots/4.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/screenshots/5.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-game-boy-advance/golden-sun-the-lost-age/vignette.jpg"
+                                                                        },
                  "AMSTRAD CPC|FEUD":  {
                                           "s":  [
                                                     "jeux/amstrad-cpc/feud/screenshots/1.jpg"
@@ -1008,12 +1106,16 @@
                                                                         ],
                                                                   "v":  "jeux/snk-neo-geo/real-bout-fatal-fury-special/vignette.jpg"
                                                               },
-                 "NINTENDO GAME BOY|WARIO BLAST FEATURING BOMBERMAN!":  {
-                                                                            "s":  [
-                                                                                      "jeux/nintendo-game-boy/wario-blast-featuring-bomberman/screenshots/1.jpg"
-                                                                                  ],
-                                                                            "v":  "jeux/nintendo-game-boy/wario-blast-featuring-bomberman/vignette.jpg"
-                                                                        },
+                 "NINTENDO GAME BOY ADVANCE|CASTLEVANIA: CIRCLE OF THE MOON":  {
+                                                                                   "s":  [
+                                                                                             "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/screenshots/1.jpg",
+                                                                                             "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/screenshots/2.jpg",
+                                                                                             "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/screenshots/3.jpg",
+                                                                                             "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/screenshots/4.jpg",
+                                                                                             "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/screenshots/5.jpg"
+                                                                                         ],
+                                                                                   "v":  "jeux/nintendo-game-boy-advance/castlevania-circle-of-the-moon/vignette.jpg"
+                                                                               },
                  "NINTENDO SUPER NES|SOUL BLAZER":  {
                                                         "s":  [
                                                                   "jeux/nintendo-super-nes/soul-blazer/screenshots/1.jpg"
@@ -1044,6 +1146,12 @@
                                                                                           ],
                                                                                     "v":  "jeux/nintendo-super-nes/street-fighter-ii-turbo-hyper-fighting/vignette.jpg"
                                                                                 },
+                 "SEGA MEGADRIVE|FORGOTTEN WORLDS":  {
+                                                         "s":  [
+                                                                   "jeux/sega-megadrive/forgotten-worlds/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-megadrive/forgotten-worlds/vignette.jpg"
+                                                     },
                  "NINTENDO GAME BOY|MEGA MAN V":  {
                                                       "s":  [
                                                                 "jeux/nintendo-game-boy/mega-man-v/screenshots/1.jpg"
@@ -1093,6 +1201,12 @@
                                                         ],
                                                   "v":  "jeux/sega-megadrive/sparkster/vignette.jpg"
                                               },
+                 "NINTENDO GAME BOY ADVANCE|FINAL FANTASY TACTICS ADVANCE":  {
+                                                                                 "s":  [
+                                                                                           "jeux/nintendo-game-boy-advance/final-fantasy-tactics-advance/screenshots/1.jpg"
+                                                                                       ],
+                                                                                 "v":  "jeux/nintendo-game-boy-advance/final-fantasy-tactics-advance/vignette.jpg"
+                                                                             },
                  "NINTENDO GAME BOY|MR. NUTZ":  {
                                                     "s":  [
                                                               "jeux/nintendo-game-boy/mr-nutz/screenshots/1.jpg"
@@ -1216,12 +1330,14 @@
                                                                       ],
                                                                 "v":  "jeux/commodore-amiga-aga/the-chaos-engine/vignette.jpg"
                                                             },
-                 "SEGA MEGADRIVE|HELLFIRE":  {
-                                                 "s":  [
-                                                           "jeux/sega-megadrive/hellfire/screenshots/1.jpg"
-                                                       ],
-                                                 "v":  "jeux/sega-megadrive/hellfire/vignette.jpg"
-                                             },
+                 "SNK NEO-GEO|REAL BOUT FATAL FURY 2: THE NEWCOMERS":  {
+                                                                           "s":  [
+                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/1.jpg",
+                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/2.jpg",
+                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/3.jpg"
+                                                                                 ],
+                                                                           "v":  "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/vignette.jpg"
+                                                                       },
                  "COMMODORE AMIGA (AGA)|THEME PARK":  {
                                                           "s":  [
                                                                     "jeux/commodore-amiga-aga/theme-park/screenshots/1.jpg"
@@ -1254,12 +1370,12 @@
                                                               ],
                                                         "v":  "jeux/snk-neo-geo/prehistoric-isle-2/vignette.jpg"
                                                     },
-                 "SEGA SATURN|THE LEGEND OF OASIS":  {
-                                                         "s":  [
-                                                                   "jeux/sega-saturn/the-legend-of-oasis/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-saturn/the-legend-of-oasis/vignette.jpg"
-                                                     },
+                 "SEGA MEGADRIVE|ALIEN SOLDIER":  {
+                                                      "s":  [
+                                                                "jeux/sega-megadrive/alien-soldier/screenshots/1.jpg"
+                                                            ],
+                                                      "v":  "jeux/sega-megadrive/alien-soldier/vignette.jpg"
+                                                  },
                  "NEC PC-ENGINE CD|STAR PARODIA":  {
                                                        "s":  [
                                                                  "jeux/nec-pc-engine-cd/star-parodia/screenshots/1.jpg",
@@ -1337,6 +1453,12 @@
                                                                          ],
                                                                    "v":  "jeux/snk-neo-geo/the-king-of-fighters-95/vignette.jpg"
                                                                },
+                 "NINTENDO GAME BOY ADVANCE|MEGA MAN ZERO 4":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-game-boy-advance/mega-man-zero-4/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-game-boy-advance/mega-man-zero-4/vignette.jpg"
+                                                               },
                  "AMSTRAD CPC|BRUCE LEE":  {
                                                "s":  [
                                                          "jeux/amstrad-cpc/bruce-lee/screenshots/1.jpg"
@@ -1367,12 +1489,18 @@
                                                        ],
                                                  "v":  "jeux/amstrad-cpc/chuckie-egg/vignette.jpg"
                                              },
-                 "NINTENDO GAME BOY|THE KING OF FIGHTERS \u002795":  {
-                                                                         "s":  [
-                                                                                   "jeux/nintendo-game-boy/the-king-of-fighters-95/screenshots/1.jpg"
-                                                                               ],
-                                                                         "v":  "jeux/nintendo-game-boy/the-king-of-fighters-95/vignette.jpg"
-                                                                     },
+                 "NINTENDO SUPER NES|DRAGON BALL Z: SUPER BUTOUDEN 3":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-3/screenshots/1.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-3/vignette.jpg"
+                                                                        },
+                 "SEGA MEGADRIVE|ALISIA DRAGOON":  {
+                                                       "s":  [
+                                                                 "jeux/sega-megadrive/alisia-dragoon/screenshots/1.jpg"
+                                                             ],
+                                                       "v":  "jeux/sega-megadrive/alisia-dragoon/vignette.jpg"
+                                                   },
                  "NINTENDO GAME BOY COLOR|LOONEY TUNES COLLECTOR: MARTIAN REVENGE!":  {
                                                                                           "s":  [
                                                                                                     "jeux/nintendo-game-boy-color/looney-tunes-collector-martian-revenge/screenshots/1.jpg"
@@ -1398,12 +1526,6 @@
                                                         ],
                                                   "v":  "jeux/snk-neo-geo/metal-slug-5/vignette.jpg"
                                               },
-                 "SEGA DREAMCAST|SKIES OF ARCADIA":  {
-                                                         "s":  [
-                                                                   "jeux/sega-dreamcast/skies-of-arcadia/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-dreamcast/skies-of-arcadia/vignette.jpg"
-                                                     },
                  "COMMODORE C64|GHOSTBUSTERS":  {
                                                     "s":  [
                                                               "jeux/commodore-c64/ghostbusters/screenshots/1.jpg"
@@ -1437,24 +1559,30 @@
                                                        ],
                                                  "v":  "jeux/sega-saturn/mega-man-x3/vignette.jpg"
                                              },
-                 "SEGA MEGADRIVE|ELEMENTAL MASTER":  {
-                                                         "s":  [
-                                                                   "jeux/sega-megadrive/elemental-master/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-megadrive/elemental-master/vignette.jpg"
-                                                     },
+                 "NINTENDO GAME BOY ADVANCE|MARIO GOLF: ADVANCE TOUR":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-game-boy-advance/mario-golf-advance-tour/screenshots/1.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-game-boy-advance/mario-golf-advance-tour/vignette.jpg"
+                                                                        },
+                 "NINTENDO 64|PILOTWINGS 64":  {
+                                                   "s":  [
+                                                             "jeux/nintendo-64/pilotwings-64/screenshots/1.jpg"
+                                                         ],
+                                                   "v":  "jeux/nintendo-64/pilotwings-64/vignette.jpg"
+                                               },
                  "NINTENDO GAME BOY|BOMBERMAN GB":  {
                                                         "s":  [
                                                                   "jeux/nintendo-game-boy/bomberman-gb/screenshots/1.jpg"
                                                               ],
                                                         "v":  "jeux/nintendo-game-boy/bomberman-gb/vignette.jpg"
                                                     },
-                 "SEGA MEGADRIVE|WORLD OF ILLUSION STARRING MICKEY MOUSE AND DONALD DUCK":  {
-                                                                                                "s":  [
-                                                                                                          "jeux/sega-megadrive/world-of-illusion-starring-mickey-mouse-and-donald-duck/screenshots/1.jpg"
-                                                                                                      ],
-                                                                                                "v":  "jeux/sega-megadrive/world-of-illusion-starring-mickey-mouse-and-donald-duck/vignette.jpg"
-                                                                                            },
+                 "COMMODORE C64|GHOULS \u0027N\u0027 GHOSTS":  {
+                                                                   "s":  [
+                                                                             "jeux/commodore-c64/ghouls-n-ghosts/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/commodore-c64/ghouls-n-ghosts/vignette.jpg"
+                                                               },
                  "SEGA DREAMCAST|DEAD OR ALIVE 2":  {
                                                         "s":  [
                                                                   "jeux/sega-dreamcast/dead-or-alive-2/screenshots/1.jpg"
@@ -1472,12 +1600,6 @@
                                                             "jeux/nintendo-nes/shatterhand/screenshots/1.jpg"
                                                         ],
                                                   "v":  "jeux/nintendo-nes/shatterhand/vignette.jpg"
-                                              },
-                 "COMMODORE AMIGA|OVERKILL":  {
-                                                  "s":  [
-                                                            "jeux/commodore-amiga/overkill/screenshots/1.jpg"
-                                                        ],
-                                                  "v":  "jeux/commodore-amiga/overkill/vignette.jpg"
                                               },
                  "SEGA MASTER SYSTEM|RASTAN":  {
                                                    "s":  [
@@ -1562,6 +1684,12 @@
                                                                          ],
                                                                    "v":  "jeux/nintendo-game-boy/kirby-s-dream-land/vignette.jpg"
                                                                },
+                 "NINTENDO GAME BOY ADVANCE|METROID FUSION":  {
+                                                                  "s":  [
+                                                                            "jeux/nintendo-game-boy-advance/metroid-fusion/screenshots/1.jpg"
+                                                                        ],
+                                                                  "v":  "jeux/nintendo-game-boy-advance/metroid-fusion/vignette.jpg"
+                                                              },
                  "COMMODORE AMIGA|SWIV":  {
                                               "s":  [
                                                         "jeux/commodore-amiga/swiv/screenshots/1.jpg"
@@ -1656,6 +1784,12 @@
                                                                      ],
                                                                "v":  "jeux/commodore-amiga/historyline-1914-1918/vignette.jpg"
                                                            },
+                 "SEGA MEGADRIVE|ALTERED BEAST":  {
+                                                      "s":  [
+                                                                "jeux/sega-megadrive/altered-beast/screenshots/1.jpg"
+                                                            ],
+                                                      "v":  "jeux/sega-megadrive/altered-beast/vignette.jpg"
+                                                  },
                  "NEC PC-ENGINE CD|NEXZR":  {
                                                 "s":  [
                                                           "jeux/nec-pc-engine-cd/nexzr/screenshots/1.jpg"
@@ -1676,6 +1810,26 @@
                                                          ],
                                                    "v":  "jeux/snk-neo-geo/magician-lord/vignette.jpg"
                                                },
+                 "ATARI JAGUAR|IRON SOLDIER 2":  {
+                                                     "s":  [
+                                                               "jeux/atari-jaguar/iron-soldier-2/screenshots/1.jpg"
+                                                           ],
+                                                     "v":  "jeux/atari-jaguar/iron-soldier-2/vignette.jpg"
+                                                 },
+                 "NINTENDO GAME BOY ADVANCE|FIRE EMBLEM: THE SACRED STONES":  {
+                                                                                  "s":  [
+                                                                                            "jeux/nintendo-game-boy-advance/fire-emblem-the-sacred-stones/screenshots/1.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/fire-emblem-the-sacred-stones/screenshots/2.jpg",
+                                                                                            "jeux/nintendo-game-boy-advance/fire-emblem-the-sacred-stones/screenshots/3.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/nintendo-game-boy-advance/fire-emblem-the-sacred-stones/vignette.jpg"
+                                                                              },
+                 "NINTENDO SUPER NES|THE ADVENTURES OF BATMAN \u0026 ROBIN":  {
+                                                                                  "s":  [
+                                                                                            "jeux/nintendo-super-nes/the-adventures-of-batman-robin/screenshots/1.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/nintendo-super-nes/the-adventures-of-batman-robin/vignette.jpg"
+                                                                              },
                  "SEGA CD|LUNAR: ETERNAL BLUE":  {
                                                      "s":  [
                                                                "jeux/sega-cd/lunar-eternal-blue/screenshots/1.jpg",
@@ -1707,6 +1861,16 @@
                                                                      ],
                                                                "v":  "jeux/sega-master-system/sonic-the-hedgehog/vignette.jpg"
                                                            },
+                 "NINTENDO GAME BOY ADVANCE|POKÉMON FIRERED VERSION":  {
+                                                                           "s":  [
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-firered-version/screenshots/1.jpg",
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-firered-version/screenshots/2.jpg",
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-firered-version/screenshots/3.jpg",
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-firered-version/screenshots/4.jpg",
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-firered-version/screenshots/5.jpg"
+                                                                                 ],
+                                                                           "v":  "jeux/nintendo-game-boy-advance/pokemon-firered-version/vignette.jpg"
+                                                                       },
                  "SNK NEO-GEO|AERO FIGHTERS 2":  {
                                                      "s":  [
                                                                "jeux/snk-neo-geo/aero-fighters-2/screenshots/1.jpg",
@@ -1792,6 +1956,12 @@
                                                                                              ],
                                                                                        "v":  "jeux/nintendo-super-nes/super-mario-rpg-legend-of-the-seven-stars/vignette.jpg"
                                                                                    },
+                 "NINTENDO GAME BOY ADVANCE|ADVANCE WARS":  {
+                                                                "s":  [
+                                                                          "jeux/nintendo-game-boy-advance/advance-wars/screenshots/1.jpg"
+                                                                      ],
+                                                                "v":  "jeux/nintendo-game-boy-advance/advance-wars/vignette.jpg"
+                                                            },
                  "SEGA 32X|KNUCKLES\u0027 CHAOTIX":  {
                                                          "s":  [
                                                                    "jeux/sega-32x/knuckles-chaotix/screenshots/1.jpg"
@@ -1883,6 +2053,12 @@
                                                             ],
                                                       "v":  "jeux/commodore-amiga/street-rod-2/vignette.jpg"
                                                   },
+                 "NEC PC-ENGINE|PARASOL STARS: THE STORY OF BUBBLE BOBBLE III":  {
+                                                                                     "s":  [
+                                                                                               "jeux/nec-pc-engine/parasol-stars-the-story-of-bubble-bobble-iii/screenshots/1.jpg"
+                                                                                           ],
+                                                                                     "v":  "jeux/nec-pc-engine/parasol-stars-the-story-of-bubble-bobble-iii/vignette.jpg"
+                                                                                 },
                  "COMMODORE AMIGA|STREET ROD":  {
                                                     "s":  [
                                                               "jeux/commodore-amiga/street-rod/screenshots/1.jpg"
@@ -2000,6 +2176,12 @@
                                                             ],
                                                       "v":  "jeux/sega-megadrive/super-hang-on/vignette.jpg"
                                                   },
+                 "SEGA SATURN|X-MEN: CHILDREN OF THE ATOM":  {
+                                                                 "s":  [
+                                                                           "jeux/sega-saturn/x-men-children-of-the-atom/screenshots/1.jpg"
+                                                                       ],
+                                                                 "v":  "jeux/sega-saturn/x-men-children-of-the-atom/vignette.jpg"
+                                                             },
                  "SNK NEO-GEO|SPIN MASTER":  {
                                                  "s":  [
                                                            "jeux/snk-neo-geo/spin-master/screenshots/1.jpg",
@@ -2097,12 +2279,12 @@
                                                                                      ],
                                                                                "v":  "jeux/nintendo-gamecube/paper-mario-the-thousand-year-door/vignette.jpg"
                                                                            },
-                 "SEGA MEGADRIVE|FORGOTTEN WORLDS":  {
-                                                         "s":  [
-                                                                   "jeux/sega-megadrive/forgotten-worlds/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-megadrive/forgotten-worlds/vignette.jpg"
-                                                     },
+                 "NINTENDO SUPER NES|FINAL FANTASY VI (III)":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-super-nes/final-fantasy-vi-iii/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-super-nes/final-fantasy-vi-iii/vignette.jpg"
+                                                               },
                  "COMMODORE C64|ZAXXON":  {
                                               "s":  [
                                                         "jeux/commodore-c64/zaxxon/screenshots/1.png"
@@ -2236,12 +2418,18 @@
                                                                 ],
                                                           "v":  "jeux/nintendo-nes/the-legend-of-zelda/vignette.jpg"
                                                       },
-                 "COMMODORE AMIGA (AGA)|TURRICAN II AGA":  {
-                                                               "s":  [
-                                                                         "jeux/commodore-amiga-aga/turrican-ii-aga/screenshots/1.jpg"
-                                                                     ],
-                                                               "v":  "jeux/commodore-amiga-aga/turrican-ii-aga/vignette.jpg"
-                                                           },
+                 "SEGA MASTER SYSTEM|QUARTET":  {
+                                                    "s":  [
+                                                              "jeux/sega-master-system/quartet/screenshots/1.jpg"
+                                                          ],
+                                                    "v":  "jeux/sega-master-system/quartet/vignette.jpg"
+                                                },
+                 "NINTENDO GAME BOY ADVANCE|ASTRO BOY: OMEGA FACTOR":  {
+                                                                           "s":  [
+                                                                                     "jeux/nintendo-game-boy-advance/astro-boy-omega-factor/screenshots/1.jpg"
+                                                                                 ],
+                                                                           "v":  "jeux/nintendo-game-boy-advance/astro-boy-omega-factor/vignette.jpg"
+                                                                       },
                  "NINTENDO 64|BANJO-KAZOOIE":  {
                                                    "s":  [
                                                              "jeux/nintendo-64/banjo-kazooie/screenshots/1.jpg"
@@ -2258,12 +2446,22 @@
                                                                             ],
                                                                       "v":  "jeux/commodore-amiga/james-pond-underwater-agent/vignette.jpg"
                                                                   },
-                 "COMMODORE AMIGA|MOONSTONE: A HARD DAYS KNIGHT":  {
-                                                                       "s":  [
-                                                                                 "jeux/commodore-amiga/moonstone-a-hard-days-knight/screenshots/1.jpg"
-                                                                             ],
-                                                                       "v":  "jeux/commodore-amiga/moonstone-a-hard-days-knight/vignette.jpg"
-                                                                   },
+                 "COMMODORE AMIGA|RAILROAD TYCOON":  {
+                                                         "s":  [
+                                                                   "jeux/commodore-amiga/railroad-tycoon/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/commodore-amiga/railroad-tycoon/vignette.jpg"
+                                                     },
+                 "NINTENDO GAME BOY ADVANCE|CASTLEVANIA: HARMONY OF DISSONANCE":  {
+                                                                                      "s":  [
+                                                                                                "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/screenshots/1.jpg",
+                                                                                                "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/screenshots/2.jpg",
+                                                                                                "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/screenshots/3.jpg",
+                                                                                                "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/screenshots/4.jpg",
+                                                                                                "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/screenshots/5.jpg"
+                                                                                            ],
+                                                                                      "v":  "jeux/nintendo-game-boy-advance/castlevania-harmony-of-dissonance/vignette.jpg"
+                                                                                  },
                  "SEGA DREAMCAST|CRAZY TAXI 2":  {
                                                      "s":  [
                                                                "jeux/sega-dreamcast/crazy-taxi-2/screenshots/1.jpg"
@@ -2343,6 +2541,12 @@
                                                                ],
                                                          "v":  "jeux/sega-megadrive/phantasy-star-ii/vignette.jpg"
                                                      },
+                 "SEGA MEGADRIVE|SHINING IN THE DARKNESS":  {
+                                                                "s":  [
+                                                                          "jeux/sega-megadrive/shining-in-the-darkness/screenshots/1.jpg"
+                                                                      ],
+                                                                "v":  "jeux/sega-megadrive/shining-in-the-darkness/vignette.jpg"
+                                                            },
                  "COMMODORE C64|PITFALL II: LOST CAVERNS":  {
                                                                 "s":  [
                                                                           "jeux/commodore-c64/pitfall-ii-lost-caverns/screenshots/1.jpg"
@@ -2413,12 +2617,12 @@
                                              ],
                                        "v":  "jeux/3do/road-rash/vignette.jpg"
                                    },
-                 "NINTENDO SUPER NES|THE ADVENTURES OF BATMAN \u0026 ROBIN":  {
-                                                                                  "s":  [
-                                                                                            "jeux/nintendo-super-nes/the-adventures-of-batman-robin/screenshots/1.jpg"
-                                                                                        ],
-                                                                                  "v":  "jeux/nintendo-super-nes/the-adventures-of-batman-robin/vignette.jpg"
-                                                                              },
+                 "SEGA MASTER SYSTEM|WONDER BOY III: THE DRAGON\u0027S TRAP":  {
+                                                                                   "s":  [
+                                                                                             "jeux/sega-master-system/wonder-boy-iii-the-dragon-s-trap/screenshots/1.jpg"
+                                                                                         ],
+                                                                                   "v":  "jeux/sega-master-system/wonder-boy-iii-the-dragon-s-trap/vignette.jpg"
+                                                                               },
                  "COMMODORE C64|PAPERBOY":  {
                                                 "s":  [
                                                           "jeux/commodore-c64/paperboy/screenshots/1.jpg"
@@ -2463,12 +2667,12 @@
                                                                      ],
                                                                "v":  "jeux/commodore-amiga/jumping-jack-son/vignette.jpg"
                                                            },
-                 "SEGA MEGADRIVE|ALIEN STORM":  {
-                                                    "s":  [
-                                                              "jeux/sega-megadrive/alien-storm/screenshots/1.jpg"
-                                                          ],
-                                                    "v":  "jeux/sega-megadrive/alien-storm/vignette.jpg"
-                                                },
+                 "COMMODORE AMIGA|THE LOST PATROL":  {
+                                                         "s":  [
+                                                                   "jeux/commodore-amiga/the-lost-patrol/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/commodore-amiga/the-lost-patrol/vignette.jpg"
+                                                     },
                  "NINTENDO GAME BOY|MOTOCROSS MANIACS":  {
                                                              "s":  [
                                                                        "jeux/nintendo-game-boy/motocross-maniacs/screenshots/1.jpg"
@@ -2568,12 +2772,12 @@
                                                                                 ],
                                                                           "v":  "jeux/nintendo-game-boy-color/super-mario-bros-deluxe/vignette.jpg"
                                                                       },
-                 "SEGA MEGADRIVE|SHINING IN THE DARKNESS":  {
-                                                                "s":  [
-                                                                          "jeux/sega-megadrive/shining-in-the-darkness/screenshots/1.jpg"
-                                                                      ],
-                                                                "v":  "jeux/sega-megadrive/shining-in-the-darkness/vignette.jpg"
-                                                            },
+                 "SEGA MEGADRIVE|ALIEN STORM":  {
+                                                    "s":  [
+                                                              "jeux/sega-megadrive/alien-storm/screenshots/1.jpg"
+                                                          ],
+                                                    "v":  "jeux/sega-megadrive/alien-storm/vignette.jpg"
+                                                },
                  "COMMODORE AMIGA|FLASHBACK":  {
                                                    "s":  [
                                                              "jeux/commodore-amiga/flashback/screenshots/1.jpg"
@@ -2607,12 +2811,12 @@
                                                           ],
                                                     "v":  "jeux/nintendo-super-nes/aladdin/vignette.jpg"
                                                 },
-                 "SEGA MEGADRIVE|THE STORY OF THOR":  {
-                                                          "s":  [
-                                                                    "jeux/sega-megadrive/the-story-of-thor/screenshots/1.jpg"
-                                                                ],
-                                                          "v":  "jeux/sega-megadrive/the-story-of-thor/vignette.jpg"
-                                                      },
+                 "COMMODORE AMIGA|INDIANA JONES AND THE FATE OF ATLANTIS":  {
+                                                                                "s":  [
+                                                                                          "jeux/commodore-amiga/indiana-jones-and-the-fate-of-atlantis/screenshots/1.jpg"
+                                                                                      ],
+                                                                                "v":  "jeux/commodore-amiga/indiana-jones-and-the-fate-of-atlantis/vignette.jpg"
+                                                                            },
                  "NINTENDO SUPER NES|TERRANIGMA":  {
                                                        "s":  [
                                                                  "jeux/nintendo-super-nes/terranigma/screenshots/1.jpg"
@@ -2625,6 +2829,12 @@
                                                       ],
                                                 "v":  "jeux/commodore-c64/blue-max/vignette.jpg"
                                             },
+                 "SEGA MEGADRIVE|VECTORMAN":  {
+                                                  "s":  [
+                                                            "jeux/sega-megadrive/vectorman/screenshots/1.jpg"
+                                                        ],
+                                                  "v":  "jeux/sega-megadrive/vectorman/vignette.jpg"
+                                              },
                  "NINTENDO SUPER NES|KIRBY\u0027S AVALANCHE":  {
                                                                    "s":  [
                                                                              "jeux/nintendo-super-nes/kirby-s-avalanche/screenshots/1.jpg"
@@ -2667,12 +2877,12 @@
                                                                                             ],
                                                                                       "v":  "jeux/sega-master-system/the-lucky-dime-caper-starring-donald-duck/vignette.jpg"
                                                                                   },
-                 "SEGA MEGADRIVE|GHOSTBUSTERS":  {
-                                                     "s":  [
-                                                               "jeux/sega-megadrive/ghostbusters/screenshots/1.jpg"
-                                                           ],
-                                                     "v":  "jeux/sega-megadrive/ghostbusters/vignette.jpg"
-                                                 },
+                 "SEGA MEGADRIVE|FLINK":  {
+                                              "s":  [
+                                                        "jeux/sega-megadrive/flink/screenshots/1.png"
+                                                    ],
+                                              "v":  "jeux/sega-megadrive/flink/vignette.jpg"
+                                          },
                  "NINTENDO GAME BOY|BIONIC COMMANDO":  {
                                                            "s":  [
                                                                      "jeux/nintendo-game-boy/bionic-commando/screenshots/1.jpg"
@@ -2685,6 +2895,12 @@
                                                      ],
                                                "v":  "jeux/nintendo-nes/solstice/vignette.jpg"
                                            },
+                 "NINTENDO GAME BOY ADVANCE|POKÉMON EMERALD VERSION":  {
+                                                                           "s":  [
+                                                                                     "jeux/nintendo-game-boy-advance/pokemon-emerald-version/screenshots/1.jpg"
+                                                                                 ],
+                                                                           "v":  "jeux/nintendo-game-boy-advance/pokemon-emerald-version/vignette.jpg"
+                                                                       },
                  "COMMODORE AMIGA|NEBULUS":  {
                                                  "s":  [
                                                            "jeux/commodore-amiga/nebulus/screenshots/1.jpg"
@@ -2759,6 +2975,12 @@
                                                                                 ],
                                                                           "v":  "jeux/nintendo-super-nes/dragon-ball-z-super-butouden/vignette.jpg"
                                                                       },
+                 "NINTENDO GAME BOY ADVANCE|MARIO KART: SUPER CIRCUIT":  {
+                                                                             "s":  [
+                                                                                       "jeux/nintendo-game-boy-advance/mario-kart-super-circuit/screenshots/1.jpg"
+                                                                                   ],
+                                                                             "v":  "jeux/nintendo-game-boy-advance/mario-kart-super-circuit/vignette.jpg"
+                                                                         },
                  "COMMODORE AMIGA|DYNA BLASTER":  {
                                                       "s":  [
                                                                 "jeux/commodore-amiga/dyna-blaster/screenshots/1.jpg"
@@ -2813,14 +3035,6 @@
                                                              ],
                                                        "v":  "jeux/sega-megadrive/gunstar-heroes/vignette.jpg"
                                                    },
-                 "SNK NEO-GEO|REAL BOUT FATAL FURY 2: THE NEWCOMERS":  {
-                                                                           "s":  [
-                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/1.jpg",
-                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/2.jpg",
-                                                                                     "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/screenshots/3.jpg"
-                                                                                 ],
-                                                                           "v":  "jeux/snk-neo-geo/real-bout-fatal-fury-2-the-newcomers/vignette.jpg"
-                                                                       },
                  "NINTENDO NES|TINY TOON ADVENTURES":  {
                                                            "s":  [
                                                                      "jeux/nintendo-nes/tiny-toon-adventures/screenshots/1.jpg"
@@ -2842,12 +3056,12 @@
                                                            ],
                                                      "v":  "jeux/sony-playstation/einhaender/vignette.jpg"
                                                  },
-                 "NINTENDO GAME BOY COLOR|HARRY POTTER AND THE SORCERER\u0027S STONE":  {
-                                                                                            "s":  [
-                                                                                                      "jeux/nintendo-game-boy-color/harry-potter-and-the-sorcerer-s-stone/screenshots/1.jpg"
-                                                                                                  ],
-                                                                                            "v":  "jeux/nintendo-game-boy-color/harry-potter-and-the-sorcerer-s-stone/vignette.jpg"
-                                                                                        },
+                 "NINTENDO GAME BOY ADVANCE|WARIOWARE, INC.: MEGA MICROGAME$!":  {
+                                                                                     "s":  [
+                                                                                               "jeux/nintendo-game-boy-advance/warioware-inc-mega-microgame/screenshots/1.jpg"
+                                                                                           ],
+                                                                                     "v":  "jeux/nintendo-game-boy-advance/warioware-inc-mega-microgame/vignette.jpg"
+                                                                                 },
                  "SEGA DREAMCAST|STREET FIGHTER III: 3RD STRIKE":  {
                                                                        "s":  [
                                                                                  "jeux/sega-dreamcast/street-fighter-iii-3rd-strike/screenshots/1.jpg"
@@ -2900,6 +3114,12 @@
                                                                                        ],
                                                                                  "v":  "jeux/commodore-amiga/monkey-island-2-lechuck-s-revenge/vignette.jpg"
                                                                              },
+                 "NINTENDO GAME BOY ADVANCE|MARIO VS. DONKEY KONG":  {
+                                                                         "s":  [
+                                                                                   "jeux/nintendo-game-boy-advance/mario-vs-donkey-kong/screenshots/1.jpg"
+                                                                               ],
+                                                                         "v":  "jeux/nintendo-game-boy-advance/mario-vs-donkey-kong/vignette.jpg"
+                                                                     },
                  "NINTENDO SUPER NES|STAR FOX":  {
                                                      "s":  [
                                                                "jeux/nintendo-super-nes/star-fox/screenshots/1.jpg"
@@ -2924,12 +3144,6 @@
                                                                ],
                                                          "v":  "jeux/nintendo-super-nes/mega-man-x-3/vignette.jpg"
                                                      },
-                 "SEGA MASTER SYSTEM|SHINOBI":  {
-                                                    "s":  [
-                                                              "jeux/sega-master-system/shinobi/screenshots/1.jpg"
-                                                          ],
-                                                    "v":  "jeux/sega-master-system/shinobi/vignette.jpg"
-                                                },
                  "NINTENDO SUPER NES|THE IGNITION FACTOR":  {
                                                                 "s":  [
                                                                           "jeux/nintendo-super-nes/the-ignition-factor/screenshots/1.jpg"
@@ -3234,6 +3448,12 @@
                                                          ],
                                                    "v":  "jeux/commodore-amiga/gobliiins/vignette.jpg"
                                                },
+                 "SEGA MEGADRIVE|WORLD OF ILLUSION STARRING MICKEY MOUSE AND DONALD DUCK":  {
+                                                                                                "s":  [
+                                                                                                          "jeux/sega-megadrive/world-of-illusion-starring-mickey-mouse-and-donald-duck/screenshots/1.jpg"
+                                                                                                      ],
+                                                                                                "v":  "jeux/sega-megadrive/world-of-illusion-starring-mickey-mouse-and-donald-duck/vignette.jpg"
+                                                                                            },
                  "NINTENDO SUPER NES|SUPER CHASE H.Q.":  {
                                                              "s":  [
                                                                        "jeux/nintendo-super-nes/super-chase-h-q/screenshots/1.jpg"
@@ -3246,12 +3466,12 @@
                                                             ],
                                                       "v":  "jeux/nec-pc-engine/blazing-lazers/vignette.jpg"
                                                   },
-                 "SEGA MEGADRIVE|ALISIA DRAGOON":  {
-                                                       "s":  [
-                                                                 "jeux/sega-megadrive/alisia-dragoon/screenshots/1.jpg"
-                                                             ],
-                                                       "v":  "jeux/sega-megadrive/alisia-dragoon/vignette.jpg"
-                                                   },
+                 "NINTENDO GAME BOY|AVENGING SPIRIT":  {
+                                                           "s":  [
+                                                                     "jeux/nintendo-game-boy/avenging-spirit/screenshots/1.jpg"
+                                                                 ],
+                                                           "v":  "jeux/nintendo-game-boy/avenging-spirit/vignette.jpg"
+                                                       },
                  "COMMODORE AMIGA|EYE OF THE BEHOLDER II: THE LEGEND OF DARKMOON":  {
                                                                                         "s":  [
                                                                                                   "jeux/commodore-amiga/eye-of-the-beholder-ii-the-legend-of-darkmoon/screenshots/1.jpg"
@@ -3295,18 +3515,19 @@
                                                              ],
                                                        "v":  "jeux/sega-master-system/black-belt/vignette.jpg"
                                                    },
+                 "NINTENDO GAME BOY ADVANCE|FINAL FANTASY VI ADVANCE":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-game-boy-advance/final-fantasy-vi-advance/screenshots/1.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/final-fantasy-vi-advance/screenshots/2.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-game-boy-advance/final-fantasy-vi-advance/vignette.jpg"
+                                                                        },
                  "NEC PC-ENGINE|SUPER STAR SOLDIER":  {
                                                           "s":  [
                                                                     "jeux/nec-pc-engine/super-star-soldier/screenshots/1.jpg"
                                                                 ],
                                                           "v":  "jeux/nec-pc-engine/super-star-soldier/vignette.jpg"
                                                       },
-                 "NINTENDO GAME BOY|AVENGING SPIRIT":  {
-                                                           "s":  [
-                                                                     "jeux/nintendo-game-boy/avenging-spirit/screenshots/1.jpg"
-                                                                 ],
-                                                           "v":  "jeux/nintendo-game-boy/avenging-spirit/vignette.jpg"
-                                                       },
                  "SEGA MASTER SYSTEM|MONTEZUMA\u0027S REVENGE FEATURING PANAMA JOE":  {
                                                                                           "s":  [
                                                                                                     "jeux/sega-master-system/montezuma-s-revenge-featuring-panama-joe/screenshots/1.jpg"
@@ -3338,6 +3559,15 @@
                                                                          ],
                                                                    "v":  "jeux/snk-neo-geo/neo-drift-out-new-technology/vignette.jpg"
                                                                },
+                 "NINTENDO GAME BOY ADVANCE|MOTHER 3":  {
+                                                            "s":  [
+                                                                      "jeux/nintendo-game-boy-advance/mother-3/screenshots/1.jpg",
+                                                                      "jeux/nintendo-game-boy-advance/mother-3/screenshots/2.jpg",
+                                                                      "jeux/nintendo-game-boy-advance/mother-3/screenshots/3.jpg",
+                                                                      "jeux/nintendo-game-boy-advance/mother-3/screenshots/4.jpg"
+                                                                  ],
+                                                            "v":  "jeux/nintendo-game-boy-advance/mother-3/vignette.jpg"
+                                                        },
                  "SEGA CD|KEIO FLYING SQUADRON":  {
                                                       "s":  [
                                                                 "jeux/sega-cd/keio-flying-squadron/screenshots/1.jpg",
@@ -3359,18 +3589,18 @@
                                                              ],
                                                        "v":  "jeux/commodore-amiga/ports-of-call/vignette.jpg"
                                                    },
-                 "SEGA SATURN|PANZER DRAGOON":  {
-                                                    "s":  [
-                                                              "jeux/sega-saturn/panzer-dragoon/screenshots/1.jpg"
-                                                          ],
-                                                    "v":  "jeux/sega-saturn/panzer-dragoon/vignette.jpg"
-                                                },
-                 "COMMODORE AMIGA|THE LOST PATROL":  {
-                                                         "s":  [
-                                                                   "jeux/commodore-amiga/the-lost-patrol/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/commodore-amiga/the-lost-patrol/vignette.jpg"
-                                                     },
+                 "NINTENDO GAME BOY|WARIO BLAST FEATURING BOMBERMAN!":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-game-boy/wario-blast-featuring-bomberman/screenshots/1.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-game-boy/wario-blast-featuring-bomberman/vignette.jpg"
+                                                                        },
+                 "AMSTRAD CPC|RICK DANGEROUS II":  {
+                                                       "s":  [
+                                                                 "jeux/amstrad-cpc/rick-dangerous-ii/screenshots/1.jpg"
+                                                             ],
+                                                       "v":  "jeux/amstrad-cpc/rick-dangerous-ii/vignette.jpg"
+                                                   },
                  "SEGA MEGADRIVE|SOLEIL":  {
                                                "s":  [
                                                          "jeux/sega-megadrive/soleil/screenshots/1.jpg"
@@ -3401,6 +3631,12 @@
                                                                       ],
                                                                 "v":  "jeux/commodore-c64/arkanoid-revenge-of-doh/vignette.jpg"
                                                             },
+                 "SEGA DREAMCAST|REZ":  {
+                                            "s":  [
+                                                      "jeux/sega-dreamcast/rez/screenshots/1.jpg"
+                                                  ],
+                                            "v":  "jeux/sega-dreamcast/rez/vignette.jpg"
+                                        },
                  "COMMODORE AMIGA|GOLDEN AXE":  {
                                                     "s":  [
                                                               "jeux/commodore-amiga/golden-axe/screenshots/1.jpg"
@@ -3507,18 +3743,12 @@
                                                                       ],
                                                                 "v":  "jeux/sony-playstation/final-fantasy-tactics/vignette.jpg"
                                                             },
-                 "SEGA MEGADRIVE|FLINK":  {
-                                              "s":  [
-                                                        "jeux/sega-megadrive/flink/screenshots/1.png"
-                                                    ],
-                                              "v":  "jeux/sega-megadrive/flink/vignette.jpg"
-                                          },
-                 "AMSTRAD CPC|RICK DANGEROUS II":  {
-                                                       "s":  [
-                                                                 "jeux/amstrad-cpc/rick-dangerous-ii/screenshots/1.jpg"
-                                                             ],
-                                                       "v":  "jeux/amstrad-cpc/rick-dangerous-ii/vignette.jpg"
-                                                   },
+                 "SEGA DREAMCAST|SKIES OF ARCADIA":  {
+                                                         "s":  [
+                                                                   "jeux/sega-dreamcast/skies-of-arcadia/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-dreamcast/skies-of-arcadia/vignette.jpg"
+                                                     },
                  "NINTENDO GAME BOY|THE LEGEND OF ZELDA: LINK\u0027S AWAKENING":  {
                                                                                       "s":  [
                                                                                                 "jeux/nintendo-game-boy/the-legend-of-zelda-link-s-awakening/screenshots/1.jpg"
@@ -3562,12 +3792,12 @@
                                                          ],
                                                    "v":  "jeux/snk-neo-geo/puzzle-bobble/vignette.jpg"
                                                },
-                 "SEGA MEGADRIVE|FLICKY":  {
-                                               "s":  [
-                                                         "jeux/sega-megadrive/flicky/screenshots/1.jpg"
-                                                     ],
-                                               "v":  "jeux/sega-megadrive/flicky/vignette.jpg"
-                                           },
+                 "SEGA MEGADRIVE|CHIKI CHIKI BOYS":  {
+                                                         "s":  [
+                                                                   "jeux/sega-megadrive/chiki-chiki-boys/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-megadrive/chiki-chiki-boys/vignette.jpg"
+                                                     },
                  "ATARI JAGUAR|TEMPEST 2000":  {
                                                    "s":  [
                                                              "jeux/atari-jaguar/tempest-2000/screenshots/1.jpg"
@@ -3653,6 +3883,12 @@
                                                                ],
                                                          "v":  "jeux/sega-master-system/power-strike/vignette.jpg"
                                                      },
+                 "NINTENDO GAME BOY ADVANCE|CASTLEVANIA: ARIA OF SORROW":  {
+                                                                               "s":  [
+                                                                                         "jeux/nintendo-game-boy-advance/castlevania-aria-of-sorrow/screenshots/1.jpg"
+                                                                                     ],
+                                                                               "v":  "jeux/nintendo-game-boy-advance/castlevania-aria-of-sorrow/vignette.jpg"
+                                                                           },
                  "SEGA MEGADRIVE|PHANTASY STAR IV":  {
                                                          "s":  [
                                                                    "jeux/sega-megadrive/phantasy-star-iv/screenshots/1.jpg"
@@ -3677,12 +3913,12 @@
                                                              ],
                                                        "v":  "jeux/nintendo-game-boy/mega-man-iv/vignette.jpg"
                                                    },
-                 "SEGA CD|SHINING FORCE CD":  {
-                                                  "s":  [
-                                                            "jeux/sega-cd/shining-force-cd/screenshots/1.jpg"
-                                                        ],
-                                                  "v":  "jeux/sega-cd/shining-force-cd/vignette.jpg"
-                                              },
+                 "NINTENDO GAME BOY ADVANCE|SUPER MARIO ADVANCE 4: SUPER MARIO BROS. 3":  {
+                                                                                              "s":  [
+                                                                                                        "jeux/nintendo-game-boy-advance/super-mario-advance-4-super-mario-bros-3/screenshots/1.jpg"
+                                                                                                    ],
+                                                                                              "v":  "jeux/nintendo-game-boy-advance/super-mario-advance-4-super-mario-bros-3/vignette.jpg"
+                                                                                          },
                  "AMSTRAD CPC|YIE AR KUNG-FU":  {
                                                     "s":  [
                                                               "jeux/amstrad-cpc/yie-ar-kung-fu/screenshots/1.jpg"
@@ -3734,11 +3970,15 @@
                                                               ],
                                                         "v":  "jeux/nintendo-game-boy/mega-man-iii/vignette.jpg"
                                                     },
-                 "NEC PC-ENGINE|PARASOL STARS: THE STORY OF BUBBLE BOBBLE III":  {
+                 "NINTENDO GAME BOY ADVANCE|ADVANCE WARS 2: BLACK HOLE RISING":  {
                                                                                      "s":  [
-                                                                                               "jeux/nec-pc-engine/parasol-stars-the-story-of-bubble-bobble-iii/screenshots/1.jpg"
+                                                                                               "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/screenshots/1.jpg",
+                                                                                               "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/screenshots/2.jpg",
+                                                                                               "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/screenshots/3.jpg",
+                                                                                               "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/screenshots/4.jpg",
+                                                                                               "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/screenshots/5.jpg"
                                                                                            ],
-                                                                                     "v":  "jeux/nec-pc-engine/parasol-stars-the-story-of-bubble-bobble-iii/vignette.jpg"
+                                                                                     "v":  "jeux/nintendo-game-boy-advance/advance-wars-2-black-hole-rising/vignette.jpg"
                                                                                  },
                  "SEGA DREAMCAST|SONIC ADVENTURE 2":  {
                                                           "s":  [
@@ -3793,12 +4033,12 @@
                                                        ],
                                                  "v":  "jeux/nintendo-nes/mega-man-2/vignette.jpg"
                                              },
-                 "SEGA MEGADRIVE|ALIEN SOLDIER":  {
-                                                      "s":  [
-                                                                "jeux/sega-megadrive/alien-soldier/screenshots/1.jpg"
-                                                            ],
-                                                      "v":  "jeux/sega-megadrive/alien-soldier/vignette.jpg"
-                                                  },
+                 "COMMODORE AMIGA|OVERKILL":  {
+                                                  "s":  [
+                                                            "jeux/commodore-amiga/overkill/screenshots/1.jpg"
+                                                        ],
+                                                  "v":  "jeux/commodore-amiga/overkill/vignette.jpg"
+                                              },
                  "COMMODORE C64|THE LAST NINJA":  {
                                                       "s":  [
                                                                 "jeux/commodore-c64/the-last-ninja/screenshots/1.png"
@@ -3817,12 +4057,28 @@
                                                                 ],
                                                           "v":  "jeux/sega-megadrive/streets-of-rage-3/vignette.jpg"
                                                       },
+                 "NINTENDO GAME BOY COLOR|HARRY POTTER AND THE SORCERER\u0027S STONE":  {
+                                                                                            "s":  [
+                                                                                                      "jeux/nintendo-game-boy-color/harry-potter-and-the-sorcerer-s-stone/screenshots/1.jpg"
+                                                                                                  ],
+                                                                                            "v":  "jeux/nintendo-game-boy-color/harry-potter-and-the-sorcerer-s-stone/vignette.jpg"
+                                                                                        },
                  "SEGA MEGADRIVE|COLUMNS":  {
                                                 "s":  [
                                                           "jeux/sega-megadrive/columns/screenshots/1.jpg"
                                                       ],
                                                 "v":  "jeux/sega-megadrive/columns/vignette.jpg"
                                             },
+                 "SONY PLAYSTATION|RAPID RELOAD":  {
+                                                       "s":  [
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/1.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/2.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/3.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/4.jpg",
+                                                                 "jeux/sony-playstation/rapid-reload/screenshots/5.jpg"
+                                                             ],
+                                                       "v":  "jeux/sony-playstation/rapid-reload/vignette.jpg"
+                                                   },
                  "NINTENDO GAME BOY|DUCKTALES":  {
                                                      "s":  [
                                                                "jeux/nintendo-game-boy/ducktales/screenshots/1.jpg",
@@ -3854,6 +4110,12 @@
                                                                                      ],
                                                                                "v":  "jeux/nec-pc-engine-cd/bonk-3-bonk-s-big-adventure-cd/vignette.jpg"
                                                                            },
+                 "NINTENDO GAME BOY ADVANCE|MEGA MAN ZERO 2":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-game-boy-advance/mega-man-zero-2/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-game-boy-advance/mega-man-zero-2/vignette.jpg"
+                                                               },
                  "SEGA SATURN|SHINING THE HOLY ARK":  {
                                                           "s":  [
                                                                     "jeux/sega-saturn/shining-the-holy-ark/screenshots/1.jpg"
@@ -3866,12 +4128,22 @@
                                                        ],
                                                  "v":  "jeux/sega-saturn/dark-savior/vignette.jpg"
                                              },
-                 "SEGA MASTER SYSTEM|QUARTET":  {
-                                                    "s":  [
-                                                              "jeux/sega-master-system/quartet/screenshots/1.jpg"
-                                                          ],
-                                                    "v":  "jeux/sega-master-system/quartet/vignette.jpg"
-                                                },
+                 "NINTENDO GAME BOY ADVANCE|MARIO TENNIS: POWER TOUR":  {
+                                                                            "s":  [
+                                                                                      "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/screenshots/1.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/screenshots/2.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/screenshots/3.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/screenshots/4.jpg",
+                                                                                      "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/screenshots/5.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/nintendo-game-boy-advance/mario-tennis-power-tour/vignette.jpg"
+                                                                        },
+                 "NINTENDO SUPER NES|THE 7TH SAGA":  {
+                                                         "s":  [
+                                                                   "jeux/nintendo-super-nes/the-7th-saga/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/nintendo-super-nes/the-7th-saga/vignette.jpg"
+                                                     },
                  "COMMODORE AMIGA|RICK DANGEROUS":  {
                                                         "s":  [
                                                                   "jeux/commodore-amiga/rick-dangerous/screenshots/1.jpg"
@@ -3939,12 +4211,12 @@
                                                                          ],
                                                                    "v":  "jeux/nintendo-super-nes/street-fighter-alpha-2/vignette.jpg"
                                                                },
-                 "SEGA MEGADRIVE|CHIKI CHIKI BOYS":  {
-                                                         "s":  [
-                                                                   "jeux/sega-megadrive/chiki-chiki-boys/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/sega-megadrive/chiki-chiki-boys/vignette.jpg"
-                                                     },
+                 "COMMODORE AMIGA|MOONSTONE: A HARD DAYS KNIGHT":  {
+                                                                       "s":  [
+                                                                                 "jeux/commodore-amiga/moonstone-a-hard-days-knight/screenshots/1.jpg"
+                                                                             ],
+                                                                       "v":  "jeux/commodore-amiga/moonstone-a-hard-days-knight/vignette.jpg"
+                                                                   },
                  "AMSTRAD CPC|RENEGADE (IMAGINE SOFTWARE)":  {
                                                                  "s":  [
                                                                            "jeux/amstrad-cpc/renegade-imagine-software/screenshots/1.jpg"
@@ -3957,12 +4229,12 @@
                                                                  ],
                                                            "v":  "jeux/sega-dreamcast/test-drive-le-mans/vignette.jpg"
                                                        },
-                 "SEGA MEGADRIVE|ALTERED BEAST":  {
-                                                      "s":  [
-                                                                "jeux/sega-megadrive/altered-beast/screenshots/1.jpg"
-                                                            ],
-                                                      "v":  "jeux/sega-megadrive/altered-beast/vignette.jpg"
-                                                  },
+                 "NINTENDO GAMECUBE|METROID PRIME":  {
+                                                         "s":  [
+                                                                   "jeux/nintendo-gamecube/metroid-prime/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/nintendo-gamecube/metroid-prime/vignette.jpg"
+                                                     },
                  "SONY PLAYSTATION|NBA HANGTIME":  {
                                                        "s":  [
                                                                  "jeux/sony-playstation/nba-hangtime/screenshots/1.jpg",
@@ -4000,16 +4272,12 @@
                                                                                      ],
                                                                                "v":  "jeux/sega-dreamcast/marvel-vs-capcom-2-new-age-of-heroes/vignette.jpg"
                                                                            },
-                 "SONY PLAYSTATION|RAPID RELOAD":  {
-                                                       "s":  [
-                                                                 "jeux/sony-playstation/rapid-reload/screenshots/1.jpg",
-                                                                 "jeux/sony-playstation/rapid-reload/screenshots/2.jpg",
-                                                                 "jeux/sony-playstation/rapid-reload/screenshots/3.jpg",
-                                                                 "jeux/sony-playstation/rapid-reload/screenshots/4.jpg",
-                                                                 "jeux/sony-playstation/rapid-reload/screenshots/5.jpg"
-                                                             ],
-                                                       "v":  "jeux/sony-playstation/rapid-reload/vignette.jpg"
-                                                   },
+                 "SEGA SATURN|THE LEGEND OF OASIS":  {
+                                                         "s":  [
+                                                                   "jeux/sega-saturn/the-legend-of-oasis/screenshots/1.jpg"
+                                                               ],
+                                                         "v":  "jeux/sega-saturn/the-legend-of-oasis/vignette.jpg"
+                                                     },
                  "COMMODORE AMIGA|NORTH \u0026 SOUTH":  {
                                                             "s":  [
                                                                       "jeux/commodore-amiga/north-south/screenshots/1.jpg"
@@ -4162,12 +4430,6 @@
                                                                            ],
                                                                      "v":  "jeux/nintendo-super-nes/zombies-ate-my-neighbors/vignette.jpg"
                                                                  },
-                 "NINTENDO GAMECUBE|METROID PRIME":  {
-                                                         "s":  [
-                                                                   "jeux/nintendo-gamecube/metroid-prime/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/nintendo-gamecube/metroid-prime/vignette.jpg"
-                                                     },
                  "SEGA SATURN|STREET FIGHTER ALPHA 2":  {
                                                             "s":  [
                                                                       "jeux/sega-saturn/street-fighter-alpha-2/screenshots/1.jpg"
@@ -4192,6 +4454,12 @@
                                                                     ],
                                                               "v":  "jeux/sega-saturn/x-men-vs-street-fighter/vignette.jpg"
                                                           },
+                 "NINTENDO GAME BOY ADVANCE|SONIC ADVANCE 3":  {
+                                                                   "s":  [
+                                                                             "jeux/nintendo-game-boy-advance/sonic-advance-3/screenshots/1.jpg"
+                                                                         ],
+                                                                   "v":  "jeux/nintendo-game-boy-advance/sonic-advance-3/vignette.jpg"
+                                                               },
                  "SNK NEO-GEO|PUZZLE BOBBLE 2":  {
                                                      "s":  [
                                                                "jeux/snk-neo-geo/puzzle-bobble-2/screenshots/1.jpg",
@@ -4224,6 +4492,12 @@
                                                             ],
                                                       "v":  "jeux/snk-neo-geo/the-last-blade-2/vignette.jpg"
                                                   },
+                 "NINTENDO GAME BOY ADVANCE|THE LEGEND OF ZELDA: THE MINISH CAP":  {
+                                                                                       "s":  [
+                                                                                                 "jeux/nintendo-game-boy-advance/the-legend-of-zelda-the-minish-cap/screenshots/1.jpg"
+                                                                                             ],
+                                                                                       "v":  "jeux/nintendo-game-boy-advance/the-legend-of-zelda-the-minish-cap/vignette.jpg"
+                                                                                   },
                  "SNK NEO-GEO|TWINKLE STAR SPRITES":  {
                                                           "s":  [
                                                                     "jeux/snk-neo-geo/twinkle-star-sprites/screenshots/1.jpg",
@@ -4249,12 +4523,12 @@
                                                             ],
                                                       "v":  "jeux/nintendo-nes/captain-skyhawk/vignette.jpg"
                                                   },
-                 "NINTENDO SUPER NES|U.N. SQUADRON":  {
-                                                          "s":  [
-                                                                    "jeux/nintendo-super-nes/u-n-squadron/screenshots/1.jpg"
-                                                                ],
-                                                          "v":  "jeux/nintendo-super-nes/u-n-squadron/vignette.jpg"
-                                                      },
+                 "COMMODORE AMIGA (AGA)|TURRICAN II AGA":  {
+                                                               "s":  [
+                                                                         "jeux/commodore-amiga-aga/turrican-ii-aga/screenshots/1.jpg"
+                                                                     ],
+                                                               "v":  "jeux/commodore-amiga-aga/turrican-ii-aga/vignette.jpg"
+                                                           },
                  "NINTENDO GAMECUBE|STAR FOX ASSAULT":  {
                                                             "s":  [
                                                                       "jeux/nintendo-gamecube/star-fox-assault/screenshots/1.jpg"
@@ -4267,12 +4541,12 @@
                                                         ],
                                                   "v":  "jeux/sega-saturn/dragon-force/vignette.jpg"
                                               },
-                 "NINTENDO SUPER NES|FINAL FANTASY VI (III)":  {
-                                                                   "s":  [
-                                                                             "jeux/nintendo-super-nes/final-fantasy-vi-iii/screenshots/1.jpg"
-                                                                         ],
-                                                                   "v":  "jeux/nintendo-super-nes/final-fantasy-vi-iii/vignette.jpg"
-                                                               },
+                 "SEGA DREAMCAST|OUTTRIGGER":  {
+                                                   "s":  [
+                                                             "jeux/sega-dreamcast/outtrigger/screenshots/1.jpg"
+                                                         ],
+                                                   "v":  "jeux/sega-dreamcast/outtrigger/vignette.jpg"
+                                               },
                  "NEC PC-ENGINE CD|LORDS OF THUNDER":  {
                                                            "s":  [
                                                                      "jeux/nec-pc-engine-cd/lords-of-thunder/screenshots/1.jpg"
@@ -4288,12 +4562,6 @@
                                                              ],
                                                        "v":  "jeux/snk-neo-geo/samurai-shodown-v/vignette.jpg"
                                                    },
-                 "COMMODORE C64|GHOULS \u0027N\u0027 GHOSTS":  {
-                                                                   "s":  [
-                                                                             "jeux/commodore-c64/ghouls-n-ghosts/screenshots/1.jpg"
-                                                                         ],
-                                                                   "v":  "jeux/commodore-c64/ghouls-n-ghosts/vignette.jpg"
-                                                               },
                  "NINTENDO SUPER NES|BATMAN RETURNS":  {
                                                            "s":  [
                                                                      "jeux/nintendo-super-nes/batman-returns/screenshots/1.jpg"
@@ -4306,12 +4574,12 @@
                                                                          ],
                                                                    "v":  "jeux/nintendo-super-nes/castlevania-dracula-x/vignette.jpg"
                                                                },
-                 "SEGA DREAMCAST|REZ":  {
-                                            "s":  [
-                                                      "jeux/sega-dreamcast/rez/screenshots/1.jpg"
-                                                  ],
-                                            "v":  "jeux/sega-dreamcast/rez/vignette.jpg"
-                                        },
+                 "SEGA MEGADRIVE|FLICKY":  {
+                                               "s":  [
+                                                         "jeux/sega-megadrive/flicky/screenshots/1.jpg"
+                                                     ],
+                                               "v":  "jeux/sega-megadrive/flicky/vignette.jpg"
+                                           },
                  "SNK NEO-GEO|CAPTAIN TOMADAY":  {
                                                      "s":  [
                                                                "jeux/snk-neo-geo/captain-tomaday/screenshots/1.jpg",
@@ -4337,17 +4605,11 @@
                                                                       ],
                                                                 "v":  "jeux/nec-pc-engine-cd/ys-iv-the-dawn-of-ys/vignette.jpg"
                                                             },
-                 "SEGA DREAMCAST|OUTTRIGGER":  {
-                                                   "s":  [
-                                                             "jeux/sega-dreamcast/outtrigger/screenshots/1.jpg"
-                                                         ],
-                                                   "v":  "jeux/sega-dreamcast/outtrigger/vignette.jpg"
-                                               },
-                 "NINTENDO 64|PILOT WINGS 64":  {
+                 "SEGA MASTER SYSTEM|SHINOBI":  {
                                                     "s":  [
-                                                              "jeux/nintendo-64/pilot-wings-64/screenshots/1.jpg"
+                                                              "jeux/sega-master-system/shinobi/screenshots/1.jpg"
                                                           ],
-                                                    "v":  "jeux/nintendo-64/pilot-wings-64/vignette.jpg"
+                                                    "v":  "jeux/sega-master-system/shinobi/vignette.jpg"
                                                 },
                  "SEGA MASTER SYSTEM|ALEX KIDD IN MIRACLE WORLD":  {
                                                                        "s":  [
@@ -4486,6 +4748,12 @@
                                                                                           ],
                                                                                     "v":  "jeux/nintendo-super-nes/the-magical-quest-starring-mickey-mouse/vignette.jpg"
                                                                                 },
+                 "SEGA SATURN|PANZER DRAGOON":  {
+                                                    "s":  [
+                                                              "jeux/sega-saturn/panzer-dragoon/screenshots/1.jpg"
+                                                          ],
+                                                    "v":  "jeux/sega-saturn/panzer-dragoon/vignette.jpg"
+                                                },
                  "NEC PC-ENGINE|CADASH":  {
                                               "s":  [
                                                         "jeux/nec-pc-engine/cadash/screenshots/1.jpg"
@@ -4510,12 +4778,24 @@
                                                         ],
                                                   "v":  "jeux/sega-megadrive/flashback/vignette.jpg"
                                               },
-                 "NINTENDO SUPER NES|DRAGON BALL Z: SUPER BUTOUDEN 3":  {
-                                                                            "s":  [
-                                                                                      "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-3/screenshots/1.jpg"
-                                                                                  ],
-                                                                            "v":  "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-3/vignette.jpg"
-                                                                        },
+                 "SEGA MEGADRIVE|STREETS OF RAGE":  {
+                                                        "s":  [
+                                                                  "jeux/sega-megadrive/streets-of-rage/screenshots/1.png"
+                                                              ],
+                                                        "v":  "jeux/sega-megadrive/streets-of-rage/vignette.jpg"
+                                                    },
+                 "NINTENDO GAME BOY ADVANCE|2 GAMES IN 1!: DR. MARIO / PUZZLE LEAGUE":  {
+                                                                                            "s":  [
+                                                                                                      "jeux/nintendo-game-boy-advance/2-games-in-1-dr-mario-puzzle-league/screenshots/1.jpg"
+                                                                                                  ],
+                                                                                            "v":  "jeux/nintendo-game-boy-advance/2-games-in-1-dr-mario-puzzle-league/vignette.jpg"
+                                                                                        },
+                 "NINTENDO GAME BOY ADVANCE|DRILL DOZER":  {
+                                                               "s":  [
+                                                                         "jeux/nintendo-game-boy-advance/drill-dozer/screenshots/1.jpg"
+                                                                     ],
+                                                               "v":  "jeux/nintendo-game-boy-advance/drill-dozer/vignette.jpg"
+                                                           },
                  "SEGA SATURN|ASTAL":  {
                                            "s":  [
                                                      "jeux/sega-saturn/astal/screenshots/1.jpg"
@@ -4553,6 +4833,12 @@
                                                              ],
                                                        "v":  "jeux/commodore-amiga-aga/banshee/vignette.jpg"
                                                    },
+                 "NINTENDO GAME BOY ADVANCE|KIRBY \u0026 THE AMAZING MIRROR":  {
+                                                                                   "s":  [
+                                                                                             "jeux/nintendo-game-boy-advance/kirby-the-amazing-mirror/screenshots/1.jpg"
+                                                                                         ],
+                                                                                   "v":  "jeux/nintendo-game-boy-advance/kirby-the-amazing-mirror/vignette.jpg"
+                                                                               },
                  "COMMODORE C64|IKARI WARRIORS":  {
                                                       "s":  [
                                                                 "jeux/commodore-c64/ikari-warriors/screenshots/1.png"
@@ -4580,18 +4866,18 @@
                                                              ],
                                                        "v":  "jeux/sega-saturn/manx-tt-superbike/vignette.jpg"
                                                    },
+                 "SEGA MEGADRIVE|HELLFIRE":  {
+                                                 "s":  [
+                                                           "jeux/sega-megadrive/hellfire/screenshots/1.jpg"
+                                                       ],
+                                                 "v":  "jeux/sega-megadrive/hellfire/vignette.jpg"
+                                             },
                  "NINTENDO SUPER NES|EARTHWORM JIM 2":  {
                                                             "s":  [
                                                                       "jeux/nintendo-super-nes/earthworm-jim-2/screenshots/1.jpg"
                                                                   ],
                                                             "v":  "jeux/nintendo-super-nes/earthworm-jim-2/vignette.jpg"
                                                         },
-                 "NINTENDO SUPER NES|THE 7TH SAGA":  {
-                                                         "s":  [
-                                                                   "jeux/nintendo-super-nes/the-7th-saga/screenshots/1.jpg"
-                                                               ],
-                                                         "v":  "jeux/nintendo-super-nes/the-7th-saga/vignette.jpg"
-                                                     },
                  "NINTENDO GAME BOY COLOR|POKÉMON PUZZLE CHALLENGE":  {
                                                                           "s":  [
                                                                                     "jeux/nintendo-game-boy-color/pokemon-puzzle-challenge/screenshots/1.jpg"
@@ -4622,12 +4908,24 @@
                                                   ],
                                             "v":  "jeux/sega-cd/sonic-cd/vignette.jpg"
                                         },
+                 "NINTENDO GAME BOY ADVANCE|METROID: ZERO MISSION":  {
+                                                                         "s":  [
+                                                                                   "jeux/nintendo-game-boy-advance/metroid-zero-mission/screenshots/1.jpg"
+                                                                               ],
+                                                                         "v":  "jeux/nintendo-game-boy-advance/metroid-zero-mission/vignette.jpg"
+                                                                     },
                  "NEC PC-ENGINE|VOLFIED":  {
                                                "s":  [
                                                          "jeux/nec-pc-engine/volfied/screenshots/1.jpg"
                                                      ],
                                                "v":  "jeux/nec-pc-engine/volfied/vignette.jpg"
                                            },
+                 "NINTENDO SUPER NES|U.N. SQUADRON":  {
+                                                          "s":  [
+                                                                    "jeux/nintendo-super-nes/u-n-squadron/screenshots/1.jpg"
+                                                                ],
+                                                          "v":  "jeux/nintendo-super-nes/u-n-squadron/vignette.jpg"
+                                                      },
                  "NINTENDO GAMECUBE|FIRE EMBLEM: PATH OF RADIANCE":  {
                                                                          "s":  [
                                                                                    "jeux/nintendo-gamecube/fire-emblem-path-of-radiance/screenshots/1.jpg"
@@ -4694,6 +4992,12 @@
                                                               ],
                                                         "v":  "jeux/nintendo-nes/ufouria-the-saga/vignette.jpg"
                                                     },
+                 "NINTENDO GAME BOY ADVANCE|WARIO LAND 4":  {
+                                                                "s":  [
+                                                                          "jeux/nintendo-game-boy-advance/wario-land-4/screenshots/1.jpg"
+                                                                      ],
+                                                                "v":  "jeux/nintendo-game-boy-advance/wario-land-4/vignette.jpg"
+                                                            },
                  "NINTENDO GAME BOY COLOR|DONKEY KONG COUNTRY":  {
                                                                      "s":  [
                                                                                "jeux/nintendo-game-boy-color/donkey-kong-country/screenshots/1.jpg"
@@ -4750,6 +5054,12 @@
                                                             ],
                                                       "v":  "jeux/commodore-c64/marble-madness/vignette.jpg"
                                                   },
+                 "NINTENDO GAME BOY ADVANCE|NINJA FIVE-O":  {
+                                                                "s":  [
+                                                                          "jeux/nintendo-game-boy-advance/ninja-five-o/screenshots/1.jpg"
+                                                                      ],
+                                                                "v":  "jeux/nintendo-game-boy-advance/ninja-five-o/vignette.jpg"
+                                                            },
                  "SEGA DREAMCAST|PROJECT JUSTICE":  {
                                                         "s":  [
                                                                   "jeux/sega-dreamcast/project-justice/screenshots/1.jpg"
@@ -4891,12 +5201,6 @@
                                                               ],
                                                         "v":  "jeux/nintendo-game-boy-color/rayman/vignette.jpg"
                                                     },
-                 "COMMODORE AMIGA|INDIANA JONES AND THE FATE OF ATLANTIS":  {
-                                                                                "s":  [
-                                                                                          "jeux/commodore-amiga/indiana-jones-and-the-fate-of-atlantis/screenshots/1.jpg"
-                                                                                      ],
-                                                                                "v":  "jeux/commodore-amiga/indiana-jones-and-the-fate-of-atlantis/vignette.jpg"
-                                                                            },
                  "COMMODORE AMIGA|BRIAN THE LION":  {
                                                         "s":  [
                                                                   "jeux/commodore-amiga/brian-the-lion/screenshots/1.jpg"
@@ -4993,18 +5297,24 @@
                                                               ],
                                                         "v":  "jeux/nintendo-super-nes/actraiser-2/vignette.jpg"
                                                     },
+                 "NINTENDO GAME BOY ADVANCE|TACTICS OGRE: THE KNIGHT OF LODIS":  {
+                                                                                     "s":  [
+                                                                                               "jeux/nintendo-game-boy-advance/tactics-ogre-the-knight-of-lodis/screenshots/1.jpg"
+                                                                                           ],
+                                                                                     "v":  "jeux/nintendo-game-boy-advance/tactics-ogre-the-knight-of-lodis/vignette.jpg"
+                                                                                 },
                  "NINTENDO GAMECUBE|THE LEGEND OF ZELDA: TWILIGHT PRINCESS":  {
                                                                                   "s":  [
                                                                                             "jeux/nintendo-gamecube/the-legend-of-zelda-twilight-princess/screenshots/1.jpg"
                                                                                         ],
                                                                                   "v":  "jeux/nintendo-gamecube/the-legend-of-zelda-twilight-princess/vignette.jpg"
                                                                               },
-                 "SEGA MASTER SYSTEM|WONDER BOY III: THE DRAGON\u0027S TRAP":  {
-                                                                                   "s":  [
-                                                                                             "jeux/sega-master-system/wonder-boy-iii-the-dragon-s-trap/screenshots/1.jpg"
-                                                                                         ],
-                                                                                   "v":  "jeux/sega-master-system/wonder-boy-iii-the-dragon-s-trap/vignette.jpg"
-                                                                               },
+                 "NINTENDO GAME BOY ADVANCE|MEGA MAN ZERO":  {
+                                                                 "s":  [
+                                                                           "jeux/nintendo-game-boy-advance/mega-man-zero/screenshots/1.jpg"
+                                                                       ],
+                                                                 "v":  "jeux/nintendo-game-boy-advance/mega-man-zero/vignette.jpg"
+                                                             },
                  "NINTENDO 64|BANJO-TOOIE":  {
                                                  "s":  [
                                                            "jeux/nintendo-64/banjo-tooie/screenshots/1.jpg"

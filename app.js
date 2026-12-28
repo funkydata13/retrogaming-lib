@@ -24,7 +24,7 @@ function accueil(){
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
-  $('main').innerHTML='<h1>Liste des machines</h1>'+(N.length?`<details class="intro"><summary>Mises à jour</summary><ul>${N.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>`:'')+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
+  $('main').innerHTML='<h1>Lib-Rétro de funkydata</h1>'+(N.length?`<details class="intro"><summary>Mises à jour</summary><ul>${N.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></details>`:'')+G.filter(([,l])=>l.length).map(([t,l])=>(t?`<h2>${esc(t)}</h2>`:'')+`<div class="grid">${l.map(carte).join('')}</div>`).join('');
 }
 // Met en forme la fiche technique : une information par ligne de la cellule
 function technique(texte){
