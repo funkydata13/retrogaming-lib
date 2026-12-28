@@ -20,7 +20,7 @@ function nav(m){
 }
 function accueil(){
   nav();
-  const carte=m=>`<a class="card" href="#/m/${enc(m.machine)}">${img(I.machines[m.machine],m.machine)}<div>${esc(m.machine)}</div><span>${J.filter(j=>j.machine==m.machine).length} jeux</span></a>`;
+  const carte=m=>`<a class="card console" href="#/m/${enc(m.machine)}">${img(I.machines[m.machine],m.machine)}<div>${esc(m.machine)}</div><span>${J.filter(j=>j.machine==m.machine).length} jeux</span></a>`;
   const id=x=>String(x||'').trim();
   const G=C.map(c=>[c.nom,M.filter(m=>id(m.categorie)==id(c.categorie))]);
   G.push([C.length?'Autres':'',M.filter(m=>!C.some(c=>id(c.categorie)==id(m.categorie)))]);
