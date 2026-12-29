@@ -51,4 +51,15 @@ summary{padding:8px 0}
 .rang ul{margin:0;padding-left:18px}.rang li::marker{color:var(--line)}
 @media(max-width:700px){.haut{flex-direction:column-reverse}.haut img{width:100%;margin:14px auto 0}.rang{grid-template-columns:1fr;gap:4px}}
 .console .pic{background:transparent}
-</style></head><body><nav></nav><main>Chargement…</main><script src="config.js"></script><script src="app.js"></script></body></html>
+body{min-height:100vh;background-repeat:no-repeat}
+.chargement{display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:8px;padding-top:28vh;color:var(--soft);font:600 1.1rem 'Chakra Petch',sans-serif}
+.chargement i{width:14px;height:36px;border-radius:4px;background:var(--or);animation:saut .9s ease-in-out infinite alternate}
+.chargement i:nth-child(2){background:var(--rose);animation-delay:.2s}.chargement i:nth-child(3){background:var(--cyan);animation-delay:.4s}
+.chargement p{width:100%;text-align:center;margin:12px 0}
+@keyframes saut{to{transform:translateY(-14px);opacity:.5}}
+.card>span.pied{display:flex;align-items:center;gap:8px;margin:auto 12px 0;padding:8px 0 0;border-top:1px solid var(--line);min-height:36px}
+.card div:not(.pic){padding-bottom:10px}
+.score{color:var(--cyan);font-weight:600;white-space:nowrap}
+.pied .badge{float:none;margin-left:auto}
+@media(prefers-reduced-motion:reduce){.chargement i{animation:none}}
+</style></head><body><nav></nav><main><div class="chargement" role="status"><i></i><i></i><i></i><p>Chargement de la collection…</p></div></main><script src="config.js"></script><script src="app.js"></script></body></html>

@@ -64,7 +64,7 @@ function machine(nom){
   const draw=()=>{
     const q=$('main input').value.toLowerCase(),g=$('#g').value,n=$('#n').value;
     const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g))&&(!n||MODES[n][1](j.joueurs)));
-    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span>${esc(j.annee)}${j.note?' · '+esc(j.note)+'/10':''}${j.avis?' <b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
+    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span class="pied"><span>${esc(j.annee)}</span>${j.note?`<span class="score">★ ${esc(j.note)}/10</span>`:''}${j.avis?'<b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
   };
   $('main input').oninput=$('#g').onchange=$('#n').onchange=draw;draw();
 }
