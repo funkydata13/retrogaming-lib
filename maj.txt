@@ -1,3 +1,4 @@
+30/12/2026 - Ajout d'un bandeau indiquant la "version supérieure" d'un jeu ou les différences
 29/12/2026 - Ajout Sega Game Gear - MAJ 3DO, CPC - MAJ Présentation
 28/12/2026 - MAJ images, manuels | Ajout Game Boy Advance
 27/12/2026 - Ajout filtre Multijoueurs Coop ou VS
