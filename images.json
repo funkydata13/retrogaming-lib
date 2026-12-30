@@ -23,6 +23,7 @@
                      "NINTENDO GAME BOY COLOR":  "jeux/nintendo-game-boy-color/image.png",
                      "NINTENDO GAME BOY":  "jeux/nintendo-game-boy/image.png",
                      "COMMODORE C64":  "jeux/commodore-c64/image.png",
+                     "SONY PLAYSTATION PORTABLE":  "jeux/sony-playstation-portable/image.png",
                      "NINTENDO SUPER NES":  "jeux/nintendo-super-nes/image.png",
                      "SNK NEO-GEO":  "jeux/snk-neo-geo/image.png"
                  },
@@ -257,6 +258,13 @@
                                                               ],
                                                         "v":  "jeux/nintendo-nes/super-mario-bros/vignette.jpg"
                                                     },
+                 "SONY PLAYSTATION PORTABLE|GOD OF WAR: CHAINS OF OLYMPUS":  {
+                                                                                 "s":  [
+                                                                                           "jeux/sony-playstation-portable/god-of-war-chains-of-olympus/screenshots/1.jpg",
+                                                                                           "jeux/sony-playstation-portable/god-of-war-chains-of-olympus/screenshots/2.jpg"
+                                                                                       ],
+                                                                                 "v":  "jeux/sony-playstation-portable/god-of-war-chains-of-olympus/vignette.jpg"
+                                                                             },
                  "COMMODORE AMIGA|UNIVERSE":  {
                                                   "s":  [
                                                             "jeux/commodore-amiga/universe/screenshots/1.jpg"
@@ -378,6 +386,13 @@
                                                         ],
                                                   "v":  "jeux/sega-cd/shining-force-cd/vignette.jpg"
                                               },
+                 "SONY PLAYSTATION PORTABLE|CASTLEVANIA: THE DRACULA X CHRONICLES":  {
+                                                                                         "s":  [
+                                                                                                   "jeux/sony-playstation-portable/castlevania-the-dracula-x-chronicles/screenshots/1.jpg",
+                                                                                                   "jeux/sony-playstation-portable/castlevania-the-dracula-x-chronicles/screenshots/2.jpg"
+                                                                                               ],
+                                                                                         "v":  "jeux/sony-playstation-portable/castlevania-the-dracula-x-chronicles/vignette.jpg"
+                                                                                     },
                  "SEGA MEGADRIVE|MICRO MACHINES 2: TURBO TOURNAMENT":  {
                                                                            "s":  [
                                                                                      "jeux/sega-megadrive/micro-machines-2-turbo-tournament/screenshots/1.jpg"
@@ -489,6 +504,13 @@
                                                                                               ],
                                                                                         "v":  "jeux/nintendo-game-boy-color/looney-tunes-collector-martian-alert/vignette.jpg"
                                                                                     },
+                 "SONY PLAYSTATION PORTABLE|VALKYRIA CHRONICLES II":  {
+                                                                          "s":  [
+                                                                                    "jeux/sony-playstation-portable/valkyria-chronicles-ii/screenshots/1.jpg",
+                                                                                    "jeux/sony-playstation-portable/valkyria-chronicles-ii/screenshots/2.jpg"
+                                                                                ],
+                                                                          "v":  "jeux/sony-playstation-portable/valkyria-chronicles-ii/vignette.jpg"
+                                                                      },
                  "COMMODORE AMIGA (AGA)|WORMS: THE DIRECTORS CUT":  {
                                                                         "s":  [
                                                                                   "jeux/commodore-amiga-aga/worms-the-directors-cut/screenshots/1.jpg"
@@ -555,6 +577,14 @@
                                                          ],
                                                    "v":  "jeux/commodore-c64/lode-runner/vignette.jpg"
                                                },
+                 "SONY PLAYSTATION PORTABLE|LUMINES: PUZZLE FUSION":  {
+                                                                          "s":  [
+                                                                                    "jeux/sony-playstation-portable/lumines-puzzle-fusion/screenshots/1.jpg",
+                                                                                    "jeux/sony-playstation-portable/lumines-puzzle-fusion/screenshots/2.jpg",
+                                                                                    "jeux/sony-playstation-portable/lumines-puzzle-fusion/screenshots/3.jpg"
+                                                                                ],
+                                                                          "v":  "jeux/sony-playstation-portable/lumines-puzzle-fusion/vignette.jpg"
+                                                                      },
                  "SEGA MEGADRIVE|STREETS OF RAGE":  {
                                                         "s":  [
                                                                   "jeux/sega-megadrive/streets-of-rage/screenshots/1.png"
@@ -696,12 +726,27 @@
                                                                              ],
                                                                        "v":  "jeux/sega-master-system/wonder-boy-in-monster-land/vignette.jpg"
                                                                    },
+                 "SONY PLAYSTATION PORTABLE|WIPEOUT PURE":  {
+                                                                "s":  [
+                                                                          "jeux/sony-playstation-portable/wipeout-pure/screenshots/1.jpg",
+                                                                          "jeux/sony-playstation-portable/wipeout-pure/screenshots/2.jpg",
+                                                                          "jeux/sony-playstation-portable/wipeout-pure/screenshots/3.jpg"
+                                                                      ],
+                                                                "v":  "jeux/sony-playstation-portable/wipeout-pure/vignette.jpg"
+                                                            },
                  "NINTENDO GAME BOY|POKÉMON YELLOW: SPECIAL PIKACHU EDITION":  {
                                                                                    "s":  [
                                                                                              "jeux/nintendo-game-boy/pokemon-yellow-special-pikachu-edition/screenshots/1.jpg"
                                                                                          ],
                                                                                    "v":  "jeux/nintendo-game-boy/pokemon-yellow-special-pikachu-edition/vignette.jpg"
                                                                                },
+                 "SONY PLAYSTATION PORTABLE|PATAPON 2":  {
+                                                             "s":  [
+                                                                       "jeux/sony-playstation-portable/patapon-2/screenshots/1.jpg",
+                                                                       "jeux/sony-playstation-portable/patapon-2/screenshots/2.jpg"
+                                                                   ],
+                                                             "v":  "jeux/sony-playstation-portable/patapon-2/vignette.jpg"
+                                                         },
                  "NINTENDO GAME BOY|WARIO LAND: SUPER MARIO LAND 3":  {
                                                                           "s":  [
                                                                                     "jeux/nintendo-game-boy/wario-land-super-mario-land-3/screenshots/1.jpg"
@@ -735,6 +780,14 @@
                                                           ],
                                                     "v":  "jeux/sega-game-gear/gg-aleste-3/vignette.jpg"
                                                 },
+                 "SONY PLAYSTATION PORTABLE|TACTICS OGRE: LET US CLING TOGETHER":  {
+                                                                                       "s":  [
+                                                                                                 "jeux/sony-playstation-portable/tactics-ogre-let-us-cling-together/screenshots/1.jpg",
+                                                                                                 "jeux/sony-playstation-portable/tactics-ogre-let-us-cling-together/screenshots/2.jpg",
+                                                                                                 "jeux/sony-playstation-portable/tactics-ogre-let-us-cling-together/screenshots/3.jpg"
+                                                                                             ],
+                                                                                       "v":  "jeux/sony-playstation-portable/tactics-ogre-let-us-cling-together/vignette.jpg"
+                                                                                   },
                  "NINTENDO GAME BOY|CHOPLIFTER III":  {
                                                           "s":  [
                                                                     "jeux/nintendo-game-boy/choplifter-iii/screenshots/1.jpg"
@@ -822,6 +875,15 @@
                                                            ],
                                                      "v":  "jeux/snk-neo-geo/samurai-shodown/vignette.jpg"
                                                  },
+                 "SONY PLAYSTATION PORTABLE|WIPEOUT PULSE":  {
+                                                                 "s":  [
+                                                                           "jeux/sony-playstation-portable/wipeout-pulse/screenshots/1.jpg",
+                                                                           "jeux/sony-playstation-portable/wipeout-pulse/screenshots/2.jpg",
+                                                                           "jeux/sony-playstation-portable/wipeout-pulse/screenshots/3.jpg",
+                                                                           "jeux/sony-playstation-portable/wipeout-pulse/screenshots/4.jpg"
+                                                                       ],
+                                                                 "v":  "jeux/sony-playstation-portable/wipeout-pulse/vignette.jpg"
+                                                             },
                  "NEC PC-ENGINE|THE LEGENDARY AXE":  {
                                                          "s":  [
                                                                    "jeux/nec-pc-engine/the-legendary-axe/screenshots/1.jpg"
@@ -858,6 +920,16 @@
                                                               ],
                                                         "v":  "jeux/sega-dreamcast/jet-grind-radio/vignette.jpg"
                                                     },
+                 "SONY PLAYSTATION PORTABLE|DISGAEA: AFTERNOON OF DARKNESS":  {
+                                                                                  "s":  [
+                                                                                            "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/screenshots/1.jpg",
+                                                                                            "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/screenshots/2.jpg",
+                                                                                            "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/screenshots/3.jpg",
+                                                                                            "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/screenshots/4.jpg",
+                                                                                            "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/screenshots/5.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/sony-playstation-portable/disgaea-afternoon-of-darkness/vignette.jpg"
+                                                                              },
                  "SONY PLAYSTATION|MEGA MAN X4":  {
                                                       "s":  [
                                                                 "jeux/sony-playstation/mega-man-x4/screenshots/1.jpg",
@@ -1643,6 +1715,14 @@
                                                           ],
                                                     "v":  "jeux/commodore-c64/ghostbusters/vignette.jpg"
                                                 },
+                 "SONY PLAYSTATION PORTABLE|GOD OF WAR: GHOST OF SPARTA":  {
+                                                                               "s":  [
+                                                                                         "jeux/sony-playstation-portable/god-of-war-ghost-of-sparta/screenshots/1.jpg",
+                                                                                         "jeux/sony-playstation-portable/god-of-war-ghost-of-sparta/screenshots/2.jpg",
+                                                                                         "jeux/sony-playstation-portable/god-of-war-ghost-of-sparta/screenshots/3.jpg"
+                                                                                     ],
+                                                                               "v":  "jeux/sony-playstation-portable/god-of-war-ghost-of-sparta/vignette.jpg"
+                                                                           },
                  "COMMODORE AMIGA|PINBALL FANTASIES":  {
                                                            "s":  [
                                                                      "jeux/commodore-amiga/pinball-fantasies/screenshots/1.jpg"
@@ -1718,6 +1798,15 @@
                                                            ],
                                                      "v":  "jeux/nintendo-game-boy/dr-mario/vignette.jpg"
                                                  },
+                 "SONY PLAYSTATION PORTABLE|FINAL FANTASY IV: THE COMPLETE COLLECTION":  {
+                                                                                             "s":  [
+                                                                                                       "jeux/sony-playstation-portable/final-fantasy-iv-the-complete-collection/screenshots/1.jpg",
+                                                                                                       "jeux/sony-playstation-portable/final-fantasy-iv-the-complete-collection/screenshots/2.jpg",
+                                                                                                       "jeux/sony-playstation-portable/final-fantasy-iv-the-complete-collection/screenshots/3.jpg",
+                                                                                                       "jeux/sony-playstation-portable/final-fantasy-iv-the-complete-collection/screenshots/4.jpg"
+                                                                                                   ],
+                                                                                             "v":  "jeux/sony-playstation-portable/final-fantasy-iv-the-complete-collection/vignette.jpg"
+                                                                                         },
                  "NINTENDO NES|SHATTERHAND":  {
                                                   "s":  [
                                                             "jeux/nintendo-nes/shatterhand/screenshots/1.jpg"
@@ -2172,6 +2261,13 @@
                                                                                       ],
                                                                                 "v":  "jeux/nintendo-super-nes/metal-combat-falcon-s-revenge/vignette.jpg"
                                                                             },
+                 "SONY PLAYSTATION PORTABLE|MEGA MAN MAVERICK HUNTER X":  {
+                                                                              "s":  [
+                                                                                        "jeux/sony-playstation-portable/mega-man-maverick-hunter-x/screenshots/1.jpg",
+                                                                                        "jeux/sony-playstation-portable/mega-man-maverick-hunter-x/screenshots/2.jpg"
+                                                                                    ],
+                                                                              "v":  "jeux/sony-playstation-portable/mega-man-maverick-hunter-x/vignette.jpg"
+                                                                          },
                  "COMMODORE C64|DOUBLE DRAGON II: THE REVENGE":  {
                                                                      "s":  [
                                                                                "jeux/commodore-c64/double-dragon-ii-the-revenge/screenshots/1.jpg"
@@ -2245,12 +2341,28 @@
                                                           ],
                                                     "v":  "jeux/commodore-amiga/street-rod/vignette.jpg"
                                                 },
+                 "SONY PLAYSTATION PORTABLE|DAXTER":  {
+                                                          "s":  [
+                                                                    "jeux/sony-playstation-portable/daxter/screenshots/1.jpg",
+                                                                    "jeux/sony-playstation-portable/daxter/screenshots/2.jpg"
+                                                                ],
+                                                          "v":  "jeux/sony-playstation-portable/daxter/vignette.jpg"
+                                                      },
                  "SONY PLAYSTATION|METAL GEAR SOLID":  {
                                                            "s":  [
                                                                      "jeux/sony-playstation/metal-gear-solid/screenshots/1.jpg"
                                                                  ],
                                                            "v":  "jeux/sony-playstation/metal-gear-solid/vignette.jpg"
                                                        },
+                 "SONY PLAYSTATION PORTABLE|GRAND THEFT AUTO: LIBERTY CITY STORIES":  {
+                                                                                          "s":  [
+                                                                                                    "jeux/sony-playstation-portable/grand-theft-auto-liberty-city-stories/screenshots/1.jpg",
+                                                                                                    "jeux/sony-playstation-portable/grand-theft-auto-liberty-city-stories/screenshots/2.jpg",
+                                                                                                    "jeux/sony-playstation-portable/grand-theft-auto-liberty-city-stories/screenshots/3.jpg",
+                                                                                                    "jeux/sony-playstation-portable/grand-theft-auto-liberty-city-stories/screenshots/4.jpg"
+                                                                                                ],
+                                                                                          "v":  "jeux/sony-playstation-portable/grand-theft-auto-liberty-city-stories/vignette.jpg"
+                                                                                      },
                  "SNK NEO-GEO|GAROU: MARK OF THE WOLVES":  {
                                                                "s":  [
                                                                          "jeux/snk-neo-geo/garou-mark-of-the-wolves/screenshots/1.jpg",
@@ -2306,6 +2418,12 @@
                                                                               ],
                                                                         "v":  "jeux/sega-megadrive/advanced-busterhawk-gley-lancer/vignette.jpg"
                                                                     },
+                 "SONY PLAYSTATION PORTABLE|SYPHON FILTER: DARK MIRROR":  {
+                                                                              "s":  [
+                                                                                        "jeux/sony-playstation-portable/syphon-filter-dark-mirror/screenshots/1.jpg"
+                                                                                    ],
+                                                                              "v":  "jeux/sony-playstation-portable/syphon-filter-dark-mirror/vignette.jpg"
+                                                                          },
                  "SEGA 32X|STAR WARS ARCADE":  {
                                                    "s":  [
                                                              "jeux/sega-32x/star-wars-arcade/screenshots/1.jpg"
@@ -2425,6 +2543,13 @@
                                                                                       ],
                                                                                 "v":  "jeux/nec-pc-engine-cd/spriggan-mark-2-re-terraform-project/vignette.jpg"
                                                                             },
+                 "SONY PLAYSTATION PORTABLE|OUTRUN 2006: COAST 2 COAST":  {
+                                                                              "s":  [
+                                                                                        "jeux/sony-playstation-portable/outrun-2006-coast-2-coast/screenshots/1.jpg",
+                                                                                        "jeux/sony-playstation-portable/outrun-2006-coast-2-coast/screenshots/2.jpg"
+                                                                                    ],
+                                                                              "v":  "jeux/sony-playstation-portable/outrun-2006-coast-2-coast/vignette.jpg"
+                                                                          },
                  "NINTENDO NES|KABUKI QUANTUM FIGHTER":  {
                                                              "s":  [
                                                                        "jeux/nintendo-nes/kabuki-quantum-fighter/screenshots/1.jpg"
@@ -2937,6 +3062,13 @@
                                                                   ],
                                                             "v":  "jeux/snk-neo-geo/money-puzzle-exchanger/vignette.jpg"
                                                         },
+                 "SONY PLAYSTATION PORTABLE|RIDGE RACER 2":  {
+                                                                 "s":  [
+                                                                           "jeux/sony-playstation-portable/ridge-racer-2/screenshots/1.jpg",
+                                                                           "jeux/sony-playstation-portable/ridge-racer-2/screenshots/2.jpg"
+                                                                       ],
+                                                                 "v":  "jeux/sony-playstation-portable/ridge-racer-2/vignette.jpg"
+                                                             },
                  "NINTENDO GAME BOY COLOR|THE LEGEND OF ZELDA: ORACLE OF SEASONS":  {
                                                                                         "s":  [
                                                                                                   "jeux/nintendo-game-boy-color/the-legend-of-zelda-oracle-of-seasons/screenshots/1.jpg"
@@ -2974,6 +3106,14 @@
                                                        ],
                                                  "v":  "jeux/nintendo-nes/mega-man-3/vignette.jpg"
                                              },
+                 "SONY PLAYSTATION PORTABLE|LOCOROCO 2":  {
+                                                              "s":  [
+                                                                        "jeux/sony-playstation-portable/locoroco-2/screenshots/1.jpg",
+                                                                        "jeux/sony-playstation-portable/locoroco-2/screenshots/2.jpg",
+                                                                        "jeux/sony-playstation-portable/locoroco-2/screenshots/3.jpg"
+                                                                    ],
+                                                              "v":  "jeux/sony-playstation-portable/locoroco-2/vignette.jpg"
+                                                          },
                  "NINTENDO SUPER NES|DRAGON BALL Z: SUPER BUTOUDEN 2":  {
                                                                             "s":  [
                                                                                       "jeux/nintendo-super-nes/dragon-ball-z-super-butouden-2/screenshots/1.jpg"
@@ -3050,6 +3190,13 @@
                                                              ],
                                                        "v":  "jeux/nintendo-super-nes/terranigma/vignette.jpg"
                                                    },
+                 "SONY PLAYSTATION PORTABLE|YS SEVEN":  {
+                                                            "s":  [
+                                                                      "jeux/sony-playstation-portable/ys-seven/screenshots/1.jpg",
+                                                                      "jeux/sony-playstation-portable/ys-seven/screenshots/2.jpg"
+                                                                  ],
+                                                            "v":  "jeux/sony-playstation-portable/ys-seven/vignette.jpg"
+                                                        },
                  "SNK NEO GEO POCKET COLOR|METAL SLUG: 2ND MISSION":  {
                                                                           "s":  [
                                                                                     "jeux/snk-neo-geo-pocket-color/metal-slug-2nd-mission/screenshots/1.jpg"
@@ -3116,6 +3263,13 @@
                                                                  ],
                                                            "v":  "jeux/nintendo-game-boy/bionic-commando/vignette.jpg"
                                                        },
+                 "SONY PLAYSTATION PORTABLE|KINGDOM HEARTS: BIRTH BY SLEEP":  {
+                                                                                  "s":  [
+                                                                                            "jeux/sony-playstation-portable/kingdom-hearts-birth-by-sleep/screenshots/1.jpg",
+                                                                                            "jeux/sony-playstation-portable/kingdom-hearts-birth-by-sleep/screenshots/2.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/sony-playstation-portable/kingdom-hearts-birth-by-sleep/vignette.jpg"
+                                                                              },
                  "NINTENDO NES|SOLSTICE":  {
                                                "s":  [
                                                          "jeux/nintendo-nes/solstice/screenshots/1.jpg"
@@ -3158,6 +3312,16 @@
                                                                         ],
                                                                   "v":  "jeux/nintendo-super-nes/final-fantasy-iv-ii/vignette.jpg"
                                                               },
+                 "SONY PLAYSTATION PORTABLE|GRAND THEFT AUTO: VICE CITY STORIES":  {
+                                                                                       "s":  [
+                                                                                                 "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/screenshots/1.jpg",
+                                                                                                 "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/screenshots/2.jpg",
+                                                                                                 "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/screenshots/3.jpg",
+                                                                                                 "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/screenshots/4.jpg",
+                                                                                                 "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/screenshots/5.jpg"
+                                                                                             ],
+                                                                                       "v":  "jeux/sony-playstation-portable/grand-theft-auto-vice-city-stories/vignette.jpg"
+                                                                                   },
                  "NINTENDO GAMECUBE|PIKMIN":  {
                                                   "s":  [
                                                             "jeux/nintendo-gamecube/pikmin/screenshots/1.jpg"
@@ -3322,6 +3486,14 @@
                                                                  ],
                                                            "v":  "jeux/sega-master-system/operation-wolf/vignette.jpg"
                                                        },
+                 "SONY PLAYSTATION PORTABLE|YS: THE OATH IN FELGHANA":  {
+                                                                            "s":  [
+                                                                                      "jeux/sony-playstation-portable/ys-the-oath-in-felghana/screenshots/1.jpg",
+                                                                                      "jeux/sony-playstation-portable/ys-the-oath-in-felghana/screenshots/2.jpg",
+                                                                                      "jeux/sony-playstation-portable/ys-the-oath-in-felghana/screenshots/3.jpg"
+                                                                                  ],
+                                                                            "v":  "jeux/sony-playstation-portable/ys-the-oath-in-felghana/vignette.jpg"
+                                                                        },
                  "SNK NEO GEO POCKET COLOR|SNK GALS\u0027 FIGHTERS":  {
                                                                           "s":  [
                                                                                     "jeux/snk-neo-geo-pocket-color/snk-gals-fighters/screenshots/1.jpg"
@@ -3483,6 +3655,16 @@
                                                                           ],
                                                                     "v":  "jeux/sega-dreamcast/legacy-of-kain-soul-reaver/vignette.jpg"
                                                                 },
+                 "SONY PLAYSTATION PORTABLE|CRISIS CORE: FINAL FANTASY VII":  {
+                                                                                  "s":  [
+                                                                                            "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/screenshots/1.jpg",
+                                                                                            "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/screenshots/2.jpg",
+                                                                                            "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/screenshots/3.jpg",
+                                                                                            "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/screenshots/4.jpg",
+                                                                                            "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/screenshots/5.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/sony-playstation-portable/crisis-core-final-fantasy-vii/vignette.jpg"
+                                                                              },
                  "COMMODORE AMIGA|SENSIBLE WORLD OF SOCCER 96/97":  {
                                                                         "s":  [
                                                                                   "jeux/commodore-amiga/sensible-world-of-soccer-96-97/screenshots/1.jpg",
@@ -3708,6 +3890,16 @@
                                                                    ],
                                                              "v":  "jeux/sega-game-gear/sonic-the-hedgehog-2/vignette.jpg"
                                                          },
+                 "SONY PLAYSTATION PORTABLE|JEANNE D\u0027ARC":  {
+                                                                     "s":  [
+                                                                               "jeux/sony-playstation-portable/jeanne-d-arc/screenshots/1.jpg",
+                                                                               "jeux/sony-playstation-portable/jeanne-d-arc/screenshots/2.jpg",
+                                                                               "jeux/sony-playstation-portable/jeanne-d-arc/screenshots/3.jpg",
+                                                                               "jeux/sony-playstation-portable/jeanne-d-arc/screenshots/4.jpg",
+                                                                               "jeux/sony-playstation-portable/jeanne-d-arc/screenshots/5.jpg"
+                                                                           ],
+                                                                     "v":  "jeux/sony-playstation-portable/jeanne-d-arc/vignette.jpg"
+                                                                 },
                  "NEC PC-ENGINE|LEGENDARY AXE II":  {
                                                         "s":  [
                                                                   "jeux/nec-pc-engine/legendary-axe-ii/screenshots/1.jpg"
@@ -3955,6 +4147,14 @@
                                                                       ],
                                                                 "v":  "jeux/commodore-c64/arkanoid-revenge-of-doh/vignette.jpg"
                                                             },
+                 "SONY PLAYSTATION PORTABLE|LOCOROCO":  {
+                                                            "s":  [
+                                                                      "jeux/sony-playstation-portable/locoroco/screenshots/1.jpg",
+                                                                      "jeux/sony-playstation-portable/locoroco/screenshots/2.jpg",
+                                                                      "jeux/sony-playstation-portable/locoroco/screenshots/3.jpg"
+                                                                  ],
+                                                            "v":  "jeux/sony-playstation-portable/locoroco/vignette.jpg"
+                                                        },
                  "COMMODORE AMIGA|GOLDEN AXE":  {
                                                     "s":  [
                                                               "jeux/commodore-amiga/golden-axe/screenshots/1.jpg"
@@ -4236,6 +4436,14 @@
                                                        ],
                                                  "v":  "jeux/amstrad-cpc/wec-le-mans/vignette.jpg"
                                              },
+                 "SONY PLAYSTATION PORTABLE|STAR OCEAN: SECOND EVOLUTION":  {
+                                                                                "s":  [
+                                                                                          "jeux/sony-playstation-portable/star-ocean-second-evolution/screenshots/1.jpg",
+                                                                                          "jeux/sony-playstation-portable/star-ocean-second-evolution/screenshots/2.jpg",
+                                                                                          "jeux/sony-playstation-portable/star-ocean-second-evolution/screenshots/3.jpg"
+                                                                                      ],
+                                                                                "v":  "jeux/sony-playstation-portable/star-ocean-second-evolution/vignette.jpg"
+                                                                            },
                  "AMSTRAD CPC|HEAD OVER HEELS":  {
                                                      "s":  [
                                                                "jeux/amstrad-cpc/head-over-heels/screenshots/1.jpg",
@@ -4342,6 +4550,13 @@
                                                         ],
                                                   "v":  "jeux/sega-megadrive/road-rash/vignette.jpg"
                                               },
+                 "SONY PLAYSTATION PORTABLE|PATAPON":  {
+                                                           "s":  [
+                                                                     "jeux/sony-playstation-portable/patapon/screenshots/1.jpg",
+                                                                     "jeux/sony-playstation-portable/patapon/screenshots/2.jpg"
+                                                                 ],
+                                                           "v":  "jeux/sony-playstation-portable/patapon/vignette.jpg"
+                                                       },
                  "SEGA MASTER SYSTEM|ALEX KIDD IN SHINOBI WORLD":  {
                                                                        "s":  [
                                                                                  "jeux/sega-master-system/alex-kidd-in-shinobi-world/screenshots/1.jpg"
@@ -5119,6 +5334,14 @@
                                                           ],
                                                     "v":  "jeux/sega-saturn/panzer-dragoon/vignette.jpg"
                                                 },
+                 "SONY PLAYSTATION PORTABLE|STAR OCEAN: FIRST DEPARTURE":  {
+                                                                               "s":  [
+                                                                                         "jeux/sony-playstation-portable/star-ocean-first-departure/screenshots/1.jpg",
+                                                                                         "jeux/sony-playstation-portable/star-ocean-first-departure/screenshots/2.jpg",
+                                                                                         "jeux/sony-playstation-portable/star-ocean-first-departure/screenshots/3.jpg"
+                                                                                     ],
+                                                                               "v":  "jeux/sony-playstation-portable/star-ocean-first-departure/vignette.jpg"
+                                                                           },
                  "NINTENDO 64|BLAST CORPS":  {
                                                  "s":  [
                                                            "jeux/nintendo-64/blast-corps/screenshots/1.jpg"
@@ -5341,6 +5564,13 @@
                                                       ],
                                                 "v":  "jeux/commodore-amiga/apidya/vignette.jpg"
                                             },
+                 "SONY PLAYSTATION PORTABLE|HALF-MINUTE HERO":  {
+                                                                    "s":  [
+                                                                              "jeux/sony-playstation-portable/half-minute-hero/screenshots/1.jpg",
+                                                                              "jeux/sony-playstation-portable/half-minute-hero/screenshots/2.jpg"
+                                                                          ],
+                                                                    "v":  "jeux/sony-playstation-portable/half-minute-hero/vignette.jpg"
+                                                                },
                  "NINTENDO NES|BATMAN: THE VIDEO GAME":  {
                                                              "s":  [
                                                                        "jeux/nintendo-nes/batman-the-video-game/screenshots/1.jpg"
@@ -5458,12 +5688,28 @@
                                                        ],
                                                  "v":  "jeux/snk-neo-geo/last-resort/vignette.jpg"
                                              },
+                 "SONY PLAYSTATION PORTABLE|MEGA MAN POWERED UP":  {
+                                                                       "s":  [
+                                                                                 "jeux/sony-playstation-portable/mega-man-powered-up/screenshots/1.jpg",
+                                                                                 "jeux/sony-playstation-portable/mega-man-powered-up/screenshots/2.jpg",
+                                                                                 "jeux/sony-playstation-portable/mega-man-powered-up/screenshots/3.jpg"
+                                                                             ],
+                                                                       "v":  "jeux/sony-playstation-portable/mega-man-powered-up/vignette.jpg"
+                                                                   },
                  "COMMODORE C64|MARBLE MADNESS":  {
                                                       "s":  [
                                                                 "jeux/commodore-c64/marble-madness/screenshots/1.jpg"
                                                             ],
                                                       "v":  "jeux/commodore-c64/marble-madness/vignette.jpg"
                                                   },
+                 "SONY PLAYSTATION PORTABLE|METAL GEAR SOLID: PEACE WALKER":  {
+                                                                                  "s":  [
+                                                                                            "jeux/sony-playstation-portable/metal-gear-solid-peace-walker/screenshots/1.jpg",
+                                                                                            "jeux/sony-playstation-portable/metal-gear-solid-peace-walker/screenshots/2.jpg",
+                                                                                            "jeux/sony-playstation-portable/metal-gear-solid-peace-walker/screenshots/3.jpg"
+                                                                                        ],
+                                                                                  "v":  "jeux/sony-playstation-portable/metal-gear-solid-peace-walker/vignette.jpg"
+                                                                              },
                  "NINTENDO GAME BOY ADVANCE|WARIOWARE: TWISTED!":  {
                                                                        "s":  [
                                                                                  "jeux/nintendo-game-boy-advance/warioware-twisted/screenshots/1.jpg",
@@ -5484,6 +5730,13 @@
                                                 ],
                                           "v":  "jeux/sega-cd/snatcher/vignette.jpg"
                                       },
+                 "SONY PLAYSTATION PORTABLE|FINAL FANTASY TACTICS: THE WAR OF THE LIONS":  {
+                                                                                               "s":  [
+                                                                                                         "jeux/sony-playstation-portable/final-fantasy-tactics-the-war-of-the-lions/screenshots/1.jpg",
+                                                                                                         "jeux/sony-playstation-portable/final-fantasy-tactics-the-war-of-the-lions/screenshots/2.jpg"
+                                                                                                     ],
+                                                                                               "v":  "jeux/sony-playstation-portable/final-fantasy-tactics-the-war-of-the-lions/vignette.jpg"
+                                                                                           },
                  "NINTENDO GAME BOY|BOULDER DASH":  {
                                                         "s":  [
                                                                   "jeux/nintendo-game-boy/boulder-dash/screenshots/1.jpg"
