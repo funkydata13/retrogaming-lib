@@ -52,6 +52,11 @@ const MODES={
   coop:['Coopération',t=>/\[[^\]]*C[^\]]*\]/i.test(t)],
   versus:['Versus',t=>/\[[^\]]*V[^\]]*\]/i.test(t)]
 };
+// Une note suivie de * est une note communautaire
+function score(n){
+  const c=n.includes('*'),v=esc(n.replace('*','').trim());
+  return c?`<span class="score commu" title="Note communautaire">👥 ${v}/10</span>`:`<span class="score" title="Ma note">★ ${v}/10</span>`;
+}
 function machine(nom){
   const m=M.find(x=>x.machine==nom);if(!m)return accueil();
   const L=J.filter(j=>j.machine==nom),G=[...new Set(L.flatMap(j=>j.genre.split(/ - |;/).map(s=>s.trim())).filter(Boolean))].sort();
@@ -60,11 +65,11 @@ function machine(nom){
   $('main').innerHTML=`<h1>${esc(nom)}</h1>`+
   (m.presentation||photo?`<div class="intro haut">${m.presentation?`<p class="text">${esc(m.presentation)}</p>`:''}${photo?`<img src="${esc(photo)}" alt="${esc(nom)}">`:''}</div>`:'')+
   (m.materiel?`<details class="intro"><summary>Matériel</summary>${technique(m.materiel)}</details>`:'')+`
-  <p class="filtres"><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select> <select id="n" aria-label="Nombre de joueurs"><option value="">Tous les modes</option>${Object.entries(MODES).map(([k,[t]])=>`<option value="${k}">${t}</option>`).join('')}</select></p><div id="l"></div>`;
+  <p class="filtres"><input type="search" placeholder="Chercher un jeu" aria-label="Chercher un jeu"> <select id="g" aria-label="Genre"><option value="">Tous les genres</option>${G.map(g=>`<option>${esc(g)}</option>`).join('')}</select> <select id="n" aria-label="Nombre de joueurs"><option value="">Tous les modes</option>${Object.entries(MODES).map(([k,[t]])=>`<option value="${k}">${t}</option>`).join('')}</select></p><p class="legende"><span class="score">★ Ma note</span> <span class="score commu">👥 Note communautaire</span></p><div id="l"></div>`;
   const draw=()=>{
     const q=$('main input').value.toLowerCase(),g=$('#g').value,n=$('#n').value;
     const V=L.filter(j=>j.titre.toLowerCase().includes(q)&&(!g||j.genre.split(/ - |;/).map(s=>s.trim()).includes(g))&&(!n||MODES[n][1](j.joueurs)));
-    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span class="pied"><span>${esc(j.annee)}</span>${j.note?`<span class="score">★ ${esc(j.note)}/10</span>`:''}${j.avis?'<b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
+    $('#l').innerHTML=[...new Set(V.map(j=>j.rang))].sort((a,b)=>ordre(a)-ordre(b)).map(r=>`<h2 class="${r.startsWith('TOP')?'top':r.startsWith('EXC')?'exc':'men'}">${esc(r)}</h2><div class="grid">${V.filter(j=>j.rang==r).sort((a,b)=>a.titre.localeCompare(b.titre,'fr',{numeric:true,sensitivity:'base'})).map(j=>`<a class="card" href="#/j/${J.indexOf(j)}">${img(I.jeux[nom+'|'+j.titre]?.v,j.titre)}<div>${esc(j.titre)}</div><span class="pied"><span>${esc(j.annee)}</span>${j.note?score(j.note):''}${j.avis?'<b class="badge">Avis</b>':''}</span></a>`).join('')}</div>`).join('')||'<p>Aucun jeu trouvé.</p>';
   };
   $('main input').oninput=$('#g').onchange=$('#n').onchange=draw;draw();
 }
@@ -72,7 +77,7 @@ function fiche(n){
   const j=J[n];if(!j)return accueil();
   const im=I.jeux[j.machine+'|'+j.titre]||{},s=[].concat(im.s||[]);
   const bloc=(t,c)=>c?`<section><h2>${t}</h2>${c}</section>`:'';
-  const infos=[['Classement','rang'],['Année','annee'],['Région','region'],['Genre','genre'],['Joueurs','joueurs'],['Studio / éditeur','studio_editeur'],['Note','note']].filter(([,k])=>j[k]).map(([t,k])=>`<dt>${t}</dt><dd>${esc(j[k])}</dd>`).join('');
+  const infos=[['Classement','rang'],['Année','annee'],['Région','region'],['Genre','genre'],['Joueurs','joueurs'],['Studio / éditeur','studio_editeur'],['Note','note']].filter(([,k])=>j[k]).map(([t,k])=>`<dt>${t}</dt><dd>${k=='note'?score(j.note):esc(j[k])}</dd>`).join('');
   const liens=lien(j.doc_lien,j.doc_libelle||'Documentation')+lien(j.codes_lien,'Codes')+j.autres_liens.split(' | ').map(u=>lien(u,'Autre lien')).join('');
   const id=(j.video.match(/(?:v=|youtu\.be\/)([\w-]{11})/)||[])[1];
   const video=id?`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${id}" allowfullscreen title="Vidéo"></iframe><p><a href="${esc(j.video)}" target="_blank" rel="noopener">Ouvrir sur YouTube</a></p>`:(j.video?`<ul>${lien(j.video,'Voir la vidéo')}</ul>`:'');
